@@ -1,7 +1,443 @@
 {
-  "generated_at": "2026-12-19T20:34:04+00:00",
-  "last_checked_at": "2026-12-19T20:34:04+00:00",
+  "generated_at": "2026-12-19T23:35:35+00:00",
+  "last_checked_at": "2026-12-19T23:35:35+00:00",
   "items": [
+    {
+      "id": "c3d3fb01defad4676688",
+      "title": "wolfSSL PKCS7: unsigned trailing bytes returned as verified content for ANY-typed eContent",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-121726",
+      "source": "CVE List V5 — catálogo oficial (cambios recientes)",
+      "category": "Vulnerabilidades (CVE Program)",
+      "region": "Global",
+      "published_at": "2026-12-19T23:29:48+00:00",
+      "summary": "In wolfSSL versions 5.6.4 through 5.9.4, PKCS7 SignedData verification of legacy PKCS#7 ANY-typed eContent (a non-OCTET STRING element, as RFC 2315 permits and Authenticode uses) computes the content digest over only the first ASN.1 element's value, but returns the entire eContent region to the caller as verified content. An attacker who holds any validly signed message carrying a messageDigest signed attribute can, without any key material, retag the eContent to a SEQUENCE spanning only the original value and append arbitrary trailing bytes. The signer's messageDigest still matches the first element, so verification returns success while pkcs7->content and pkcs7->contentSz include the appended, never-signed bytes. This affects the wolfCrypt entry points wc_PKCS7_VerifySignedData() and wc_PKCS7_VerifySignedData_ex() (inline-content case only; the detached, caller-supplied-hash case returns no content and is unaffected), as well as the OpenSSL-compatibility layer that wraps them: wolfSSL_PKCS7_verify(), which writes the content to its output BIO, and wolfSSL_d2i_PKCS7() / _ex() / _bio(), which verify during parse. The S/MIME reader wolfSSL_SMIME_read_PKCS7() feeds the same verificat",
+      "type": "vulnerability",
+      "tags": [
+        "general"
+      ],
+      "cves": [
+        "CVE-2026-121726"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:34+00:00",
+      "cvss": 3.7,
+      "severity": "LOW",
+      "kev": false,
+      "vendor": "wolfSSL Inc.",
+      "product": "wolfSSL",
+      "cve_record_url": "https://www.cve.org/CVERecord?id=CVE-2026-121726",
+      "related_sources": [
+        "CVE List V5 — catálogo oficial (cambios recientes)"
+      ]
+    },
+    {
+      "id": "45f2dbae6e1ce36ac391",
+      "title": "PKCS7 verification with NOVERIFY + NOINTERN accepts a bundle signed by an untrusted signer",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154291",
+      "source": "CVE List V5 — catálogo oficial (cambios recientes)",
+      "category": "Vulnerabilidades (CVE Program)",
+      "region": "Global",
+      "published_at": "2026-12-19T23:24:56+00:00",
+      "summary": "When verifying a PKCS7 bundle and using NOVERIFY + NOINTERN, wolfSSL will accept a bundle that is signed by an untrusted signer, whereas OpenSSL rejects it. Affected wolfSSL versions are 5.9.4 and earlier.",
+      "type": "vulnerability",
+      "tags": [
+        "general"
+      ],
+      "cves": [
+        "CVE-2026-154291"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:34+00:00",
+      "cvss": 2.3,
+      "severity": "LOW",
+      "kev": false,
+      "vendor": "wolfSSL",
+      "product": "wolfSSL",
+      "cve_record_url": "https://www.cve.org/CVERecord?id=CVE-2026-154291",
+      "related_sources": [
+        "CVE List V5 — catálogo oficial (cambios recientes)"
+      ]
+    },
+    {
+      "id": "7914c54716a7a4834b2f",
+      "title": "CVE-2026-154341 - Alt cert chain processing clears prior verification errors, yielding incorrect X509_V_OK",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-154341",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T22:58:20+00:00",
+      "summary": "CVE ID : CVE-2026-154341 Published : Dec. 19, 2026, 10:58 p.m. | 16 minutes ago Description : When processing a cert chain with alt cert chain enabled, ASN_NO_SIGNER_E and ASN_SELF_SIGNED_E were properly ignored but cleared any previous verification errors stored on the ssl object. This caused applications using the OpenSSL pattern of checking the ssl object for errors after verification with SSL_get_verify_result() to get an incorrect X509_V_OK. This affects wolfSSL with --enable-opensslextra + --enable-altcertchains (e.g. nginx and Apple native trust store configurations). Affected wolfSSL versions are 4.1.0 through 5.9.4. Severity: 6.3 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-154341"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "d70197aaeca37735fe24",
+      "title": "CVE-2026-155377 - linuxkm pkcs1 sign stack buffer overflow via oversized digest length",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-155377",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T22:55:31+00:00",
+      "summary": "CVE ID : CVE-2026-155377 Published : Dec. 19, 2026, 10:55 p.m. | 19 minutes ago Description : A flaw existed in the linuxkm (wolfSSL Linux kernel module) km_pkcs1_sign() and km_pkcs1pad_sign() implementations that could result in a kernel stack buffer overflow. The linuxkm pkcs1 sign implementations checked the input digest length was bounded by the RSA key size, but not that it matched exactly the specific digest size. If an attacker passed an oversized digest length via the Linux keyctl facility, then linuxkm pkcs1 sign would overwrite a 64-byte stack buffer in wc_EncodeSignature(). Only affects builds with --enable-linuxkm-lkcapi-register=all or --enable-linuxkm-lkcapi-register=rsa. Both the linuxkm pkcs1 implementations and wc_EncodeSignature() were hardened in the fix. The linuxkm code path affected is in wolfSSL versions 5.8.0 through 5.9.4. Severity: 7.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-155377"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "c4097c200a60a170e4e7",
+      "title": "CVE-2026-148956",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-148956",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T22:18:58+00:00",
+      "summary": "CVE ID : CVE-2026-148956 Published : Dec. 19, 2026, 10:18 p.m. | 56 minutes ago Description : None Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-148956"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "d472506c26af79b00190",
+      "title": "CVE-2026-117592",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-117592",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T22:18:58+00:00",
+      "summary": "CVE ID : CVE-2026-117592 Published : Dec. 19, 2026, 10:18 p.m. | 56 minutes ago Description : None Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-117592"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "152dbb6b9861acbe26f5",
+      "title": "CVE-2026-103477",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-103477",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T22:18:58+00:00",
+      "summary": "CVE ID : CVE-2026-103477 Published : Dec. 19, 2026, 10:18 p.m. | 56 minutes ago Description : None Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-103477"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "3bd172b6dbe843ccaf5a",
+      "title": "CVE-2026-147710",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-147710",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T22:18:58+00:00",
+      "summary": "CVE ID : CVE-2026-147710 Published : Dec. 19, 2026, 10:18 p.m. | 56 minutes ago Description : None Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-147710"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "7008520b84414966e7f1",
+      "title": "CVE-2026-150192 - wolfSSL_clear() issue with ephemeral-key flag reset",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150192",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T21:46:50+00:00",
+      "summary": "CVE ID : CVE-2026-150192 Published : Dec. 19, 2026, 9:46 p.m. | 1 hour, 28 minutes ago Description : Affected versions: wolfSSL 5.9.4 and wolfSSL 5.9.2. These are the current stable release and the previous stable release. The fix is not in a released version. The TLS 1.2 form has been present since wolfSSL 4.6.0. wolfSSL_clear() resets the peer ephemeral-key flags and leaves the previous peer certificate public key in its slot. The next handshake on that same WOLFSSL object can accept a peer that does not hold the key for the certificate it presents. Severity: 8.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-150192"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "28c2a6467224eb17b6d1",
+      "title": "CVE-2026-150191 - wolfSSL_X509_verify_cert() stale temporary CA",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-150191",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T21:42:41+00:00",
+      "summary": "CVE ID : CVE-2026-150191 Published : Dec. 19, 2026, 9:42 p.m. | 1 hour, 32 minutes ago Description : `wolfSSL_X509_verify_cert()` loads each candidate issuer as a temporary CA and then checks the link against every CA still loaded. A stale temporary CA lets a forged leaf verify under a real intermediate and a trusted root. This is `OPENSSL_EXTRA` only (--enable-opensslextra, --enable-opensslall, or --enable-all) and only if making calls directly to `wolfSSL_X509_verify_cert()`. The native TLS/DTLS handshake path is not affected. Severity: 8.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-150191"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "0b9320dd66398ac93aae",
+      "title": "CVE-2026-149685 - LimeSurvey Community Edition 7.11.0 through 7.15.0 Stored XSS in CPDB JSON output",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149685",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T21:20:39+00:00",
+      "summary": "CVE ID : CVE-2026-149685 Published : Dec. 19, 2026, 9:20 p.m. | 1 hour, 54 minutes ago Description : LimeSurvey Community Edition 7.11.0 through 7.15.0 contains a stored cross-site scripting vulnerability in the Central Participant Database. An authenticated user with participantpanel:create permission can store HTML in a visible custom participant attribute. Before the vendor fix, the getParticipantsJson endpoint copied that value into its JSON body without HTML encoding and sent no JSON Content-Type or nosniff header. When a logged-in user navigated to the endpoint, a browser could parse the response as HTML and execute the stored markup in that user's LimeSurvey origin. Version 7.15.1 fixes this issue. Severity: 7.2 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-149685"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "d8559ee0c9cfe4015a93",
+      "title": "CVE-2026-146651 - LimeSurvey Community Edition 7.11.0 through 7.15.0 - Stored XSS in survey logic",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-146651",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T20:51:17+00:00",
+      "summary": "CVE ID : CVE-2026-146651 Published : Dec. 19, 2026, 8:51 p.m. | 2 hours, 23 minutes ago Description : LimeSurvey Community Edition versions 7.11.0 through 7.15.0 contain a stored cross-site scripting vulnerability in the survey logic overview. An authenticated delegated user with global Surveys: Create permission can import a crafted LSA archive containing a subquestion code with HTML. The archive-import scenario bypasses the normal identifier validation, and ShowSurveyLogicFile renders the derived variable name without HTML encoding. When an administrator opens the imported survey's logic overview, attacker-controlled JavaScript executes in that administrator's LimeSurvey origin. The issue is fixed in 7.15.1. Severity: 7.4 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-146651"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "89a1e81ce446e37e2402",
+      "title": "CVE-2026-156000 - Rhtas/policy-controller-rhel9-operator: policy-controller-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156000",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T20:42:42+00:00",
+      "summary": "CVE ID : CVE-2026-156000 Published : Dec. 19, 2026, 8:42 p.m. | 2 hours, 32 minutes ago Description : Source review identified potential privileged configuration injection in Policy Controller Operator. A PolicyController specification is passed into a Helm installation that can influence images, RBAC and admission-webhook configuration. A user able to edit an accepted resource may cause actions beyond their own authority, but the reviewed installation has a fail-closed webhook restricting resource creation to a fixed namespace. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-156000"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "479463a05696bebf7d50",
+      "title": "CVE-2026-156001 - Rhtas/rhtas-rhel9-operator: secure-sign-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156001",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-19T20:42:42+00:00",
+      "summary": "CVE ID : CVE-2026-156001 Published : Dec. 19, 2026, 8:42 p.m. | 2 hours, 32 minutes ago Description : Source review identified limited cross-namespace access and resource-integrity concerns in Secure Sign Operator. Tenant-controlled component references can copy trust and identity configuration from other namespaces into tenant-readable objects, or cause writes to shared Trillian databases. Additional paths can delete named cluster RBAC objects or create monitoring resources beyond the tenant's direct authority. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-156001"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-19T23:35:16+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
     {
       "id": "83ebe716f4ee9175f684",
       "title": "CVE-2026-152407 - WordPress XStore theme < 9.7.12 - SQL Injection vulnerability",
@@ -10,7 +446,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T18:14:05+00:00",
-      "summary": "CVE ID : CVE-2026-152407 Published : Dec. 19, 2026, 6:14 p.m. | 49 minutes ago Description : Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-152407 Published : Dec. 19, 2026, 6:14 p.m. | 3 hours, 36 minutes ago Description : Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in 8theme.com XStore xstore allows Blind SQL Injection.This issue affects XStore: from n/a before 9.7.12. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -23,7 +459,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -70,7 +506,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:48:22+00:00",
-      "summary": "CVE ID : CVE-2026-155441 Published : Dec. 19, 2026, 4:48 p.m. | 2 hours, 15 minutes ago Description : In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request. Severity: 9.9 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-155441 Published : Dec. 19, 2026, 4:48 p.m. | 6 hours, 26 minutes ago Description : In MIT krb5 (aka Kerberos 5) 1.22.4, an authenticated attacker can cause kadmind to free an invalid pointer during a password-change request. Severity: 9.9 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -83,7 +519,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -102,7 +538,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:43:12+00:00",
-      "summary": "CVE ID : CVE-2026-125930 Published : Dec. 19, 2026, 4:43 p.m. | 2 hours, 20 minutes ago Description : A flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API carries the full rights of the account named in it, regardless of the scope of the credential used to obtain it. A credential of any scope, such as an OAuth token with read only access, can therefore be used to read private repository metadata and to set the account password, leading to account takeover. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-125930 Published : Dec. 19, 2026, 4:43 p.m. | 6 hours, 31 minutes ago Description : A flaw was found in the legacy v1 API of Red Hat Quay. A signed grant issued by the v1 API carries the full rights of the account named in it, regardless of the scope of the credential used to obtain it. A credential of any scope, such as an OAuth token with read only access, can therefore be used to read private repository metadata and to set the account password, leading to account takeover. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -115,7 +551,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -134,7 +570,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:43:10+00:00",
-      "summary": "CVE ID : CVE-2026-85472 Published : Dec. 19, 2026, 4:43 p.m. | 2 hours, 20 minutes ago Description : A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-85472 Published : Dec. 19, 2026, 4:43 p.m. | 6 hours, 31 minutes ago Description : A flaw was found in Quay. The proxy-cache client and repository mirror worker do not properly validate the WWW-Authenticate realm Uniform Resource Locator (URL) provided by an upstream registry. A remote attacker, by controlling or compromising an upstream registry, could redirect token requests to arbitrary internal network endpoints. This could lead to Server-Side Request Forgery (SSRF), allowing the attacker to bypass network restrictions and disclose user-stored registry credentials. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -147,7 +583,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -166,7 +602,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:42:57+00:00",
-      "summary": "CVE ID : CVE-2026-125962 Published : Dec. 19, 2026, 4:42 p.m. | 2 hours, 20 minutes ago Description : A flaw was found in the OAuth consent page of Red Hat Quay. Application names are rendered into a page that bootstraps AngularJS without being marked non-bindable, so a crafted application name is evaluated as an AngularJS expression. An organization administrator can store a name that executes script in the session of any user who opens the consent page, including co-administrators and superusers, which can lead to session compromise. Severity: 7.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-125962 Published : Dec. 19, 2026, 4:42 p.m. | 6 hours, 32 minutes ago Description : A flaw was found in the OAuth consent page of Red Hat Quay. Application names are rendered into a page that bootstraps AngularJS without being marked non-bindable, so a crafted application name is evaluated as an AngularJS expression. An organization administrator can store a name that executes script in the session of any user who opens the consent page, including co-administrators and superusers, which can lead to session compromise. Severity: 7.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -179,7 +615,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -197,7 +633,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:42:52+00:00",
-      "summary": "CVE ID : CVE-2026-125931 Published : Dec. 19, 2026, 4:42 p.m. | 2 hours, 20 minutes ago Description : A flaw was found in Red Hat Quay. The OAuth application authorization endpoint does not compare the scope requested for a new token with the scopes of the credential used to authorize the application. An attacker holding a token of limited scope can obtain a token with any scope its user can approve, escalating a read only credential to repository, organization or user administration. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-125931 Published : Dec. 19, 2026, 4:42 p.m. | 6 hours, 32 minutes ago Description : A flaw was found in Red Hat Quay. The OAuth application authorization endpoint does not compare the scope requested for a new token with the scopes of the credential used to authorize the application. An attacker holding a token of limited scope can obtain a token with any scope its user can approve, escalating a read only credential to repository, organization or user administration. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -210,7 +646,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -229,7 +665,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:38:16+00:00",
-      "summary": "CVE ID : CVE-2026-125929 Published : Dec. 19, 2026, 4:38 p.m. | 2 hours, 25 minutes ago Description : A flaw was found in the upstream proxy of Red Hat Quay. When proxy cache is enabled, the proxy forwards the browsing user's cookies, including the session cookie, to the upstream configured by an organization administrator, and returns the upstream's response headers and body on the registry origin. An attacker who controls an upstream can obtain a user's session, or run script in that user's session, when the user opens a crafted link. Severity: 7.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-125929 Published : Dec. 19, 2026, 4:38 p.m. | 6 hours, 36 minutes ago Description : A flaw was found in the upstream proxy of Red Hat Quay. When proxy cache is enabled, the proxy forwards the browsing user's cookies, including the session cookie, to the upstream configured by an organization administrator, and returns the upstream's response headers and body on the registry origin. An attacker who controls an upstream can obtain a user's session, or run script in that user's session, when the user opens a crafted link. Severity: 7.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -242,7 +678,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -260,7 +696,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:38:12+00:00",
-      "summary": "CVE ID : CVE-2026-85462 Published : Dec. 19, 2026, 4:38 p.m. | 2 hours, 25 minutes ago Description : A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod could exploit this to gain read and write access to all cluster secrets and schedule arbitrary workloads in any namespace. This effectively grants cluster-admin equivalent privileges for confidentiality and most integrity purposes. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-85462 Published : Dec. 19, 2026, 4:38 p.m. | 6 hours, 36 minutes ago Description : A flaw was found in quay-operator. When the operator is installed in AllNamespaces mode, its permissions are elevated to a ClusterRole, granting excessive cluster-wide wildcard verbs on various resources such as secrets and pods. An attacker who has compromised the operator pod could exploit this to gain read and write access to all cluster secrets and schedule arbitrary workloads in any namespace. This effectively grants cluster-admin equivalent privileges for confidentiality and most integrity purposes. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -273,7 +709,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -292,7 +728,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:37:59+00:00",
-      "summary": "CVE ID : CVE-2026-85461 Published : Dec. 19, 2026, 4:37 p.m. | 2 hours, 25 minutes ago Description : A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authenticating the builder, is logged at an informational level during startup. This sensitive token is printed verbatim in container logs, which can be accessed by users with namespace view permissions or log-platform operators. An attacker with such access could read the JWT from the logs and use it to impersonate the builder, potentially gaining unauthorized access to push and pull tokens, and SSH deploy keys. This could lead to unauthorized registry operations. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-85461 Published : Dec. 19, 2026, 4:37 p.m. | 6 hours, 37 minutes ago Description : A flaw was found in quay-builder where a registration JSON Web Token (JWT), used for authenticating the builder, is logged at an informational level during startup. This sensitive token is printed verbatim in container logs, which can be accessed by users with namespace view permissions or log-platform operators. An attacker with such access could read the JWT from the logs and use it to impersonate the builder, potentially gaining unauthorized access to push and pull tokens, and SSH deploy keys. This could lead to unauthorized registry operations. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -305,7 +741,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -323,7 +759,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:37:56+00:00",
-      "summary": "CVE ID : CVE-2026-85470 Published : Dec. 19, 2026, 4:37 p.m. | 2 hours, 25 minutes ago Description : A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell xtrace (`set -x`), which causes sensitive user data, including SSH keys and registry pull secrets, to be written to container logs. A local attacker with `pods/log` or node filesystem access could obtain this information. This vulnerability leads to unauthorized information disclosure. Severity: 7.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-85470 Published : Dec. 19, 2026, 4:37 p.m. | 6 hours, 37 minutes ago Description : A flaw was found in quay/quay-builder-qemu. The entrypoint script incorrectly enables shell xtrace (`set -x`), which causes sensitive user data, including SSH keys and registry pull secrets, to be written to container logs. A local attacker with `pods/log` or node filesystem access could obtain this information. This vulnerability leads to unauthorized information disclosure. Severity: 7.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad",
@@ -337,7 +773,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -355,7 +791,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:37:56+00:00",
-      "summary": "CVE ID : CVE-2026-125928 Published : Dec. 19, 2026, 4:37 p.m. | 2 hours, 25 minutes ago Description : A flaw was found in the legacy v1 API of Red Hat Quay. Image identifiers supplied in a request body are resolved to a manifest without checking that the manifest belongs to the repository named in the request. A user with write access to any repository can create or move tags in another repository, and a user with read access to any repository can read another repository's v1 image metadata. Severity: 7.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-125928 Published : Dec. 19, 2026, 4:37 p.m. | 6 hours, 37 minutes ago Description : A flaw was found in the legacy v1 API of Red Hat Quay. Image identifiers supplied in a request body are resolved to a manifest without checking that the manifest belongs to the repository named in the request. A user with write access to any repository can create or move tags in another repository, and a user with read access to any repository can read another repository's v1 image metadata. Severity: 7.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -368,7 +804,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -386,7 +822,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:19:22+00:00",
-      "summary": "CVE ID : CVE-2026-85463 Published : Dec. 19, 2026, 4:19 p.m. | 2 hours, 44 minutes ago Description : A flaw was found in the quay-operator. A low-privileged user, by creating a QuayRegistry, can manipulate the operator to claim or contest a network route's hostname. This bypasses security mechanisms intended to prevent unauthorized hostname assignments. This vulnerability could enable traffic interception or denial of service for other services or tenants within the cluster. Severity: 7.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-85463 Published : Dec. 19, 2026, 4:19 p.m. | 6 hours, 55 minutes ago Description : A flaw was found in the quay-operator. A low-privileged user, by creating a QuayRegistry, can manipulate the operator to claim or contest a network route's hostname. This bypasses security mechanisms intended to prevent unauthorized hostname assignments. This vulnerability could enable traffic interception or denial of service for other services or tenants within the cluster. Severity: 7.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -399,7 +835,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -417,7 +853,7 @@
       "category": "Vulnerabilidades",
       "region": "Global",
       "published_at": "2026-12-19T16:02:57+00:00",
-      "summary": "CVE ID : CVE-2026-154621 Published : Dec. 19, 2026, 4:02 p.m. | 3 hours ago Description : Source review identified potential authorization bypass in JWS Operator's handling of WebServer resources. Tenant-supplied Route hostnames and cross-namespace ImageStream references can be acted on with operator permissions without checking the requester's entitlement. A separate optional insights integration exposes a tenant-accessible channel to a component with broader credential access. Severity: 6.5 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-154621 Published : Dec. 19, 2026, 4:02 p.m. | 7 hours, 12 minutes ago Description : Source review identified potential authorization bypass in JWS Operator's handling of WebServer resources. Tenant-supplied Route hostnames and cross-namespace ImageStream references can be acted on with operator permissions without checking the requester's entitlement. A separate optional insights integration exposes a tenant-accessible channel to a component with broader credential access. Severity: 6.5 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -430,7 +866,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -444,11 +880,11 @@
       "id": "ee256d59f11b88d65da9",
       "title": "CVE-2026-156210 - ProSpamFilter DirectAdmin add-on SUID helper local privilege escalation",
       "url": "https://cvefeed.io/vuln/detail/CVE-2026-156210",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:46:48+00:00",
-      "summary": "CVE ID : CVE-2026-156210 Published : Dec. 19, 2026, 3:46 p.m. | 3 hours, 17 minutes ago Description : The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156210 Published : Dec. 19, 2026, 3:46 p.m. | 6 hours, 4 minutes ago Description : The N-able ProSpamFilter add-on for DirectAdmin before 4.0.1797661647 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -461,26 +897,25 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
         "defensa"
       ],
       "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
       ]
     },
     {
       "id": "b97c636166e07f1944d1",
       "title": "CVE-2026-156209 - ProSpamFilter cPanel add-on SUID helper local privilege escalation",
       "url": "https://cvefeed.io/vuln/detail/CVE-2026-156209",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:46:44+00:00",
-      "summary": "CVE ID : CVE-2026-156209 Published : Dec. 19, 2026, 3:46 p.m. | 3 hours, 17 minutes ago Description : The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156209 Published : Dec. 19, 2026, 3:46 p.m. | 6 hours, 4 minutes ago Description : The N-able ProSpamFilter add-on for cPanel before v3.0.1797600620 does not reliably verify the calling process of a privileged helper binary. A local user with the ability to run commands on the server can bypass the check and obtain root-level access to the add-on's credentials. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -493,15 +928,14 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
         "defensa"
       ],
       "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
       ]
     },
     {
@@ -536,11 +970,11 @@
       "id": "83e969a2968cf17d7e3a",
       "title": "CVE-2026-91974 - Xen Orchestra before 0.53.0 Unauthenticated RCE via /api/updater WebSocket",
       "url": "https://cvefeed.io/vuln/detail/CVE-2026-91974",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:58+00:00",
-      "summary": "CVE ID : CVE-2026-91974 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 40 minutes ago Description : xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-91974 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 27 minutes ago Description : xoa-updater before 0.53.0, the Xen Orchestra Appliance update service, lacks authentication on the /api/updater WebSocket endpoint because xo-server's setUpProxies() forwards WebSocket upgrades without checking the user's session. Unauthenticated attackers can call update() with an attacker-controlled URL serving a malicious npm package and its own SHA-1 digest to execute code as root. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -553,26 +987,25 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
         "defensa"
       ],
       "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
       ]
     },
     {
       "id": "2f45ffe8935ff33fbfdd",
       "title": "CVE-2026-91975 - Xen Orchestra before 0.53.0 Cleartext xoa SSH Password Exposure via XenStore",
       "url": "https://cvefeed.io/vuln/detail/CVE-2026-91975",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:57+00:00",
-      "summary": "CVE ID : CVE-2026-91975 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 40 minutes ago Description : xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via the xo.getAllObjects JSON-RPC method, the web interface, or xenstored-access.log, then gain SSH access to the appliance and take over managed pools. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-91975 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 27 minutes ago Description : xoa-updater before 0.53.0 in Xen Orchestra Appliance uses the vm-data/system-account-xoa-password XenStore entry to set the xoa SSH password, leaving it in cleartext in XenStore, which is accessible outside the guest and logged unmasked. Low-privileged users can retrieve it via the xo.getAllObjects JSON-RPC method, the web interface, or xenstored-access.log, then gain SSH access to the appliance and take over managed pools. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -585,26 +1018,25 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
         "defensa"
       ],
       "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
       ]
     },
     {
       "id": "1aa8e30a3b7c141fb8f3",
       "title": "CVE-2026-91976 - Xen Orchestra xo-server-auth-ldap before 0.10.14 LDAP Authentication Bypass via session.signIn",
       "url": "https://cvefeed.io/vuln/detail/CVE-2026-91976",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:56+00:00",
-      "summary": "CVE ID : CVE-2026-91976 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 40 minutes ago Description : Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges. Severity: 9.2 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-91976 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 27 minutes ago Description : Xen Orchestra xo-server-auth-ldap before 0.10.14 contains an authentication bypass vulnerability that allows remote attackers to sign in as any LDAP user by passing a null password to session.signIn. The null value skips empty-password checks and becomes an LDAP unauthenticated simple bind, letting attackers who know a login name gain that account's access, including XO administrator privileges. Severity: 9.2 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -617,233 +1049,14 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
         "defensa"
       ],
       "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "d034b56b820325b5481d",
-      "title": "CVE-2026-91977 - ZeroClaw through 0.9.0 Path Traversal via Shell Tool URL-Like Arguments",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-91977",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-19T15:22:55+00:00",
-      "summary": "CVE ID : CVE-2026-91977 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 40 minutes ago Description : ZeroClaw through 0.9.0 contains a path traversal vulnerability in the shell tool's path check (SecurityPolicy::forbidden_path_argument_impl), which skips any argument containing '://' on the assumption that it is a URL. Attackers who can steer the agent can create a workspace directory such as 'x:' and run allowlisted commands like 'cat x://../../outside/o.txt' to read files outside the workspace or under forbidden_paths without an approval prompt. Severity: 7.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-91977"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "7f731507614958a45f8e",
-      "title": "CVE-2026-91978 - FreeRDP 3.0.0 before 3.34.0 Heap Overflow in IMA ADPCM Encoder via Microphone Channel",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-91978",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-19T15:22:54+00:00",
-      "summary": "CVE ID : CVE-2026-91978 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 40 minutes ago Description : FreeRDP 3.0.0 before 3.34.0 contains a heap-based buffer overflow in freerdp_dsp_encode_ima_adpcm() because the IMA ADPCM encoder reserves output space only for the input size while writing server-controlled packet_size bytes per packet. Malicious RDP servers can offer WAVE_FORMAT_DVI_ADPCM with crafted nBlockAlign and FramesPerPacket values over the microphone channel to corrupt heap memory and crash clients built with WITH_DSP_EXPERIMENTAL and without FFmpeg. Severity: 6.0 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-91978"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "f80e6b36ffb0bd19b18f",
-      "title": "CVE-2026-103759 - FreeRDP before 3.34.0 Memory Exhaustion via SHOW_PROTOCOL Channel Reassembly",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-103759",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-19T15:22:53+00:00",
-      "summary": "CVE ID : CVE-2026-103759 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 40 minutes ago Description : FreeRDP from 3.32.0 before 3.34.0 contains an unbounded channel reassembly vulnerability in ChannelPduTracker for SHOW_PROTOCOL channels like cliprdr, rdpdr, and rail. Authenticated clients can send fragmented messages with FIRST but no LAST flag, causing the server to retain every byte until session end and exhaust memory. Severity: 7.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-103759"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "bfce685f8c672c786c8e",
-      "title": "CVE-2026-105082 - FreeRDP before 3.34.0 Heap Buffer Overflow via remdesk Authenticate PDU",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-105082",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-19T15:22:52+00:00",
-      "summary": "CVE ID : CVE-2026-105082 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 40 minutes ago Description : FreeRDP from 2.0.0 before 3.34.0 contains a 32-bit integer overflow in remdesk_send_ctl_authenticate_pdu() that wraps the PDU allocation size. A malicious Remote Assistance server with a crafted .msrcIncident file can shrink the heap buffer and write attacker-controlled ticket data, corrupting the heap and crashing the client. Severity: 3.6 | LOW Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-105082"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "1ccb7b329f57cec57285",
-      "title": "CVE-2026-105136 - FreeRDP before 3.34.0 Heap Overflow via cliprdr FILECONTENTS_RESPONSE",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-105136",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-19T15:22:51+00:00",
-      "summary": "CVE ID : CVE-2026-105136 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 40 minutes ago Description : FreeRDP before 3.34.0 contains an integer overflow in the cliprdr FILECONTENTS_RESPONSE length computation that leads to a heap buffer overflow. A malicious RDP server can send a FILECONTENTS_REQUEST with a large cbRequested value, wrapping the allocation size and writing roughly 4 GiB past the buffer to crash the client. Severity: 4.8 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-105136"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "c98608fc99462ff56a23",
-      "title": "CVE-2026-113803 - FreeRDP before 3.34.0 Memory Leak in RDPEWA CBOR Request Decoder",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-113803",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-19T15:22:49+00:00",
-      "summary": "CVE ID : CVE-2026-113803 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 41 minutes ago Description : FreeRDP before 3.34.0 contains a memory leak vulnerability in rdpewa_cbor_decode_request that allows malicious RDP servers to exhaust client memory by sending CBOR maps with duplicate request keys. Attackers controlling a server can repeatedly send RDPEWA WebAuthn channel messages whose earlier request buffers are never freed, growing memory until the client becomes unavailable. Severity: 5.3 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad",
-        "filtracion"
-      ],
-      "cves": [
-        "CVE-2026-113803"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "ef17f10bdc28f017ee43",
-      "title": "CVE-2026-116064 - FreeRDP before 3.34.0 Heap Buffer Overflow via FIPS Padding",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-116064",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-19T15:22:48+00:00",
-      "summary": "CVE ID : CVE-2026-116064 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 41 minutes ago Description : FreeRDP before 3.34.0 contains a heap-based buffer overflow in rdp_security_stream_out() where FIPS padding is written up to 7 bytes past the client's 4096-byte send buffer. A malicious server can require FIPS encryption, advertise a 4057-byte VCChunkSize, and make the client send a larger static-channel message, such as by reading 5000 bytes from a redirected drive, corrupting heap memory and ending the session. Severity: 5.3 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-116064"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
       ]
     },
     {
@@ -854,7 +1067,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:38+00:00",
-      "summary": "CVE ID : CVE-2026-156035 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 21 minutes ago Description : FreeRDP before 3.34.0 contains a heap use-after-free race condition in freerdp-proxy's pf_channel_rdpdr_client_pass_message that allows remote clients to crash the proxy when the target server connection drops. Attackers can send large rdpdr Device List Announce PDUs while pf_client_post_disconnect frees the unlocked context, crashing the proxy and all sessions it serves. Severity: 8.2 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156035 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 28 minutes ago Description : FreeRDP before 3.34.0 contains a heap use-after-free race condition in freerdp-proxy's pf_channel_rdpdr_client_pass_message that allows remote clients to crash the proxy when the target server connection drops. Attackers can send large rdpdr Device List Announce PDUs while pf_client_post_disconnect frees the unlocked context, crashing the proxy and all sessions it serves. Severity: 8.2 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -867,7 +1080,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -885,7 +1098,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:35+00:00",
-      "summary": "CVE ID : CVE-2026-156038 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 21 minutes ago Description : The TSMF dynamic virtual channel in the FreeRDP client before 3.34.0 has a use-after-free because tsmf_on_close stops only the stream matching callback->stream_id, then frees the channel callback while another stream's ack thread still references it. A malicious RDP server can send SET_CHANNEL_PARAMS, then ADD_STREAM and ON_SAMPLE or ON_END_OF_STREAM with a different stream id, and close the channel, causing memory corruption or a client crash. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156038 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 28 minutes ago Description : The TSMF dynamic virtual channel in the FreeRDP client before 3.34.0 has a use-after-free because tsmf_on_close stops only the stream matching callback->stream_id, then frees the channel callback while another stream's ack thread still references it. A malicious RDP server can send SET_CHANNEL_PARAMS, then ADD_STREAM and ON_SAMPLE or ON_END_OF_STREAM with a different stream id, and close the channel, causing memory corruption or a client crash. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -898,7 +1111,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -916,7 +1129,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:29+00:00",
-      "summary": "CVE ID : CVE-2026-156043 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 21 minutes ago Description : AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtain anonymous socket tokens and send forged socketUserNotificationCallback or aiSocketMessage messages to run JavaScript in victims' browsers. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156043 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 28 minutes ago Description : AVideo before 29.11.0 contains a cross-site scripting vulnerability where socket-callback escaping sanitizers fail to handle arrays and double quotes. Unauthenticated attackers obtain anonymous socket tokens and send forged socketUserNotificationCallback or aiSocketMessage messages to run JavaScript in victims' browsers. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -929,7 +1142,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -947,7 +1160,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:28+00:00",
-      "summary": "CVE ID : CVE-2026-156044 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 21 minutes ago Description : AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients relay forged socketLiveONCallback messages whose html reaches jQuery's element constructor. Attackers can obtain an anonymous WebSocket token and broadcast crafted markup to run JavaScript in every open page including admins, enabling account takeover and plugin-based code execution. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156044 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 28 minutes ago Description : AVideo before 29.11.0 contains a cross-site scripting vulnerability where anonymous socket clients relay forged socketLiveONCallback messages whose html reaches jQuery's element constructor. Attackers can obtain an anonymous WebSocket token and broadcast crafted markup to run JavaScript in every open page including admins, enabling account takeover and plugin-based code execution. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -960,7 +1173,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -978,7 +1191,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:17+00:00",
-      "summary": "CVE ID : CVE-2026-156054 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 21 minutes ago Description : WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via the unescaped logFile value. Attackers owning a restream destination can submit a crafted logFile through the add.json.php restreamer callback to execute JavaScript in an administrator's session and perform administrative actions. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156054 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 28 minutes ago Description : WWBN AVideo before 29.11.0 contains a stored cross-site scripting vulnerability in the Live plugin restream-logs admin view that allows authenticated streamers to inject scripts via the unescaped logFile value. Attackers owning a restream destination can submit a crafted logFile through the add.json.php restreamer callback to execute JavaScript in an administrator's session and perform administrative actions. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -991,7 +1204,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1009,7 +1222,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:11+00:00",
-      "summary": "CVE ID : CVE-2026-156059 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 21 minutes ago Description : Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. Unauthenticated attackers can send a multi-megabyte REST API query below the default request size limit to block the Node.js event loop for over a minute. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156059 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 28 minutes ago Description : Parse Server from 9.12.0-alpha.9 before 9.12.0-alpha.10 contains an inefficient algorithmic complexity flaw in query condition processing, which records every searched object and array and becomes very slow when conditions contain a very large number of nested objects or arrays. Unauthenticated attackers can send a multi-megabyte REST API query below the default request size limit to block the Node.js event loop for over a minute. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1022,7 +1235,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1040,7 +1253,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:22:09+00:00",
-      "summary": "CVE ID : CVE-2026-156062 Published : Dec. 19, 2026, 3:22 p.m. | 3 hours, 21 minutes ago Description : Craft CMS from 5.0.0 before 5.12.0 contains an improper authorization vulnerability that allows unauthenticated attackers to modify inactive user accounts by submitting public registration requests with their email address. Attackers can send a users/save-user request to read inactive users' profile data, delete their permissions, overwrite passwords and fields, and bypass administrator suspensions. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156062 Published : Dec. 19, 2026, 3:22 p.m. | 6 hours, 28 minutes ago Description : Craft CMS from 5.0.0 before 5.12.0 contains an improper authorization vulnerability that allows unauthenticated attackers to modify inactive user accounts by submitting public registration requests with their email address. Attackers can send a users/save-user request to read inactive users' profile data, delete their permissions, overwrite passwords and fields, and bypass administrator suspensions. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1053,7 +1266,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1071,7 +1284,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:21:52+00:00",
-      "summary": "CVE ID : CVE-2026-156078 Published : Dec. 19, 2026, 3:21 p.m. | 3 hours, 21 minutes ago Description : SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML by embedding malicious date display values in database rollups. Attackers can distribute crafted notebooks that, when imported and opened, execute code with the permissions of the user running the SiYuan desktop app. Severity: 8.4 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156078 Published : Dec. 19, 2026, 3:21 p.m. | 6 hours, 28 minutes ago Description : SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML by embedding malicious date display values in database rollups. Attackers can distribute crafted notebooks that, when imported and opened, execute code with the permissions of the user running the SiYuan desktop app. Severity: 8.4 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1084,7 +1297,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1102,7 +1315,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:21:50+00:00",
-      "summary": "CVE ID : CVE-2026-156079 Published : Dec. 19, 2026, 3:21 p.m. | 3 hours, 21 minutes ago Description : SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML by embedding malicious stored calculation output in database footers. Attackers can distribute a crafted notebook that, when imported and its database opened, executes code with the user's permissions in the Electron desktop app. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156079 Published : Dec. 19, 2026, 3:21 p.m. | 6 hours, 28 minutes ago Description : SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML by embedding malicious stored calculation output in database footers. Attackers can distribute a crafted notebook that, when imported and its database opened, executes code with the user's permissions in the Electron desktop app. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1115,7 +1328,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1133,7 +1346,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:21:49+00:00",
-      "summary": "CVE ID : CVE-2026-156080 Published : Dec. 19, 2026, 3:21 p.m. | 3 hours, 21 minutes ago Description : SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML through number formatting text in database fields. Attackers can distribute crafted notebooks that, when imported and opened in database views or the block attribute panel, execute code with the user's permissions in the Electron desktop app. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156080 Published : Dec. 19, 2026, 3:21 p.m. | 6 hours, 28 minutes ago Description : SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject HTML through number formatting text in database fields. Attackers can distribute crafted notebooks that, when imported and opened in database views or the block attribute panel, execute code with the user's permissions in the Electron desktop app. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1146,7 +1359,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1164,7 +1377,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:21:37+00:00",
-      "summary": "CVE ID : CVE-2026-156091 Published : Dec. 19, 2026, 3:21 p.m. | 3 hours, 22 minutes ago Description : Grav API plugin before 1.1.31 contains a privilege escalation vulnerability that allows non-super-admin user managers to read pending invitation acceptance tokens via GET /api/v1/invitations. Attackers holding api.users.write can accept a super admin's pending invitation through POST /api/v1/auth/invite/{token} with chosen credentials to obtain a signed-in super-admin account. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156091 Published : Dec. 19, 2026, 3:21 p.m. | 6 hours, 29 minutes ago Description : Grav API plugin before 1.1.31 contains a privilege escalation vulnerability that allows non-super-admin user managers to read pending invitation acceptance tokens via GET /api/v1/invitations. Attackers holding api.users.write can accept a super admin's pending invitation through POST /api/v1/auth/invite/{token} with chosen credentials to obtain a signed-in super-admin account. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1177,7 +1390,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1195,7 +1408,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:21:36+00:00",
-      "summary": "CVE ID : CVE-2026-156092 Published : Dec. 19, 2026, 3:21 p.m. | 3 hours, 22 minutes ago Description : OpenRemote or-dashboard-builder before 1.35.1, as used in OpenRemote Manager, renders the dashboard screenPresets displayName through Lit's unsafeHTML without encoding, causing stored cross-site scripting. A tenant user with write:insights can plant a shared dashboard whose script runs when an admin or superuser opens it in edit mode, hijacking superuser sessions to create Groovy rulesets for code execution. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156092 Published : Dec. 19, 2026, 3:21 p.m. | 6 hours, 29 minutes ago Description : OpenRemote or-dashboard-builder before 1.35.1, as used in OpenRemote Manager, renders the dashboard screenPresets displayName through Lit's unsafeHTML without encoding, causing stored cross-site scripting. A tenant user with write:insights can plant a shared dashboard whose script runs when an admin or superuser opens it in edit mode, hijacking superuser sessions to create Groovy rulesets for code execution. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1208,7 +1421,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1226,7 +1439,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:21:34+00:00",
-      "summary": "CVE ID : CVE-2026-156094 Published : Dec. 19, 2026, 3:21 p.m. | 3 hours, 22 minutes ago Description : JupyterLab 3.0.0 before 4.6.7 and 4.7.0 pre-releases before 4.7.0rc0, and Jupyter Notebook 7.0.0 before 7.6.6, contain a cross-site scripting vulnerability because the placeholder text of the Contextual Help panel and the JSON Settings Editor error pane is built as HTML from unescaped translated strings. An attacker who gets a user to import a crafted settings file with a malicious stringsPrefix, or who alters a language pack's translations, can run script in the user's session to read and write files, run kernel code, and open terminals. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156094 Published : Dec. 19, 2026, 3:21 p.m. | 6 hours, 29 minutes ago Description : JupyterLab 3.0.0 before 4.6.7 and 4.7.0 pre-releases before 4.7.0rc0, and Jupyter Notebook 7.0.0 before 7.6.6, contain a cross-site scripting vulnerability because the placeholder text of the Contextual Help panel and the JSON Settings Editor error pane is built as HTML from unescaped translated strings. An attacker who gets a user to import a crafted settings file with a malicious stringsPrefix, or who alters a language pack's translations, can run script in the user's session to read and write files, run kernel code, and open terminals. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1239,7 +1452,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1257,7 +1470,7 @@
       "category": "Vulnerabilidades de alta severidad",
       "region": "Global",
       "published_at": "2026-12-19T15:21:29+00:00",
-      "summary": "CVE ID : CVE-2026-156098 Published : Dec. 19, 2026, 3:21 p.m. | 3 hours, 22 minutes ago Description : JupyterLab 4.0.0a25 before 4.6.7 and 4.7.0a0 before 4.7.0b3, and Jupyter Notebook 7.0.0 before 7.6.6 and 7.7.0a0 before 7.7.0b3, contain a cross-site scripting vulnerability because table of contents heading numbers, seeded from the notebook's toc.base_numbering metadata, are inserted as HTML. Attackers can share a crafted notebook whose script runs in the JupyterLab origin when opened, without cell execution or notebook trust, and uses the Jupyter Server REST API to read and write files and run code. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "summary": "CVE ID : CVE-2026-156098 Published : Dec. 19, 2026, 3:21 p.m. | 6 hours, 29 minutes ago Description : JupyterLab 4.0.0a25 before 4.6.7 and 4.7.0a0 before 4.7.0b3, and Jupyter Notebook 7.0.0 before 7.6.6 and 7.7.0a0 before 7.7.0b3, contain a cross-site scripting vulnerability because table of contents heading numbers, seeded from the notebook's toc.base_numbering metadata, are inserted as HTML. Attackers can share a crafted notebook whose script runs in the JupyterLab origin when opened, without cell execution or notebook trust, and uses the Jupyter Server REST API to read and write files and run code. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
       "type": "article",
       "tags": [
         "vulnerabilidad"
@@ -1270,7 +1483,7 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:33:44+00:00",
+      "collected_at": "2026-12-19T23:35:16+00:00",
       "sectors": [
         "publico",
         "privado",
@@ -1708,41 +1921,6 @@
       ],
       "related_sources": [
         "BleepingComputer"
-      ]
-    },
-    {
-      "id": "3b007ceefd529785f5d6",
-      "title": "Security Vulnerability identified in IBM TRIRIGA - JSON /remote unsafe Class.forName enables unauthenticated SSRF/JNDI",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120649",
-      "source": "CVE List V5 — catálogo oficial (cambios recientes)",
-      "category": "Vulnerabilidades (CVE Program)",
-      "region": "Global",
-      "published_at": "2026-12-18T22:36:13+00:00",
-      "summary": "IBM TRIRIGA Application Platform 5.0.0 through 5.0.10 is vulnerable to server-side request forgery (SSRF). This may allow an authenticated attacker to send unauthorized requests from the system, potentially leading to network enumeration or facilitating other attacks.",
-      "type": "vulnerability",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-120649"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-19T20:34:03+00:00",
-      "cvss": 6.5,
-      "severity": "MEDIUM",
-      "kev": false,
-      "vendor": "IBM",
-      "product": "TRIRIGA Application Platform",
-      "cve_record_url": "https://www.cve.org/CVERecord?id=CVE-2026-120649",
-      "epss": "0.002660000",
-      "epss_percentile": "0.193280000",
-      "epss_date": "2026-12-19",
-      "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)"
       ]
     },
     {
@@ -3302,12 +3480,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 5.9,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -3448,12 +3625,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.8,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -3565,12 +3741,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 5.9,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -21678,12 +21853,11 @@
       "priority_basis": [
         "severidad crítica/CVSS ≥ 9"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 9.8,
       "severity": "CRITICAL",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -21708,12 +21882,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.1,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -21738,12 +21911,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.2,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -21797,12 +21969,11 @@
       "priority_basis": [
         "severidad crítica/CVSS ≥ 9"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 9.3,
       "severity": "CRITICAL",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -21856,12 +22027,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.1,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -23583,12 +23753,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": null,
       "severity": null,
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -23816,12 +23985,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 4.3,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -25801,12 +25969,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 6.2,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -26092,12 +26259,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 4.4,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -26644,12 +26810,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 5.4,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -26964,12 +27129,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 6.5,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -28384,12 +28548,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 6.5,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -28472,12 +28635,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.8,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -28589,12 +28751,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 7.5,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -28735,12 +28896,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.3,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -28881,12 +29041,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 7.4,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -28998,12 +29157,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.1,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -29260,12 +29418,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.6,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -29348,12 +29505,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 6.5,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -32336,12 +32492,11 @@
       "priority_basis": [
         "severidad alta/CVSS ≥ 7"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 8.1,
       "severity": "HIGH",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -32627,12 +32782,11 @@
       "priority_basis": [
         "clasificación inicial por defecto"
       ],
-      "collected_at": "2026-12-19T20:34:02+00:00",
+      "collected_at": "2026-12-19T23:35:34+00:00",
       "cvss": 4.7,
       "severity": "MEDIUM",
       "kev": false,
       "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)",
         "NVD CVE API"
       ]
     },
@@ -149604,34 +149758,6 @@
       "stale_data": true
     },
     {
-      "id": "85a4dd0cbcb372fb06a0",
-      "title": "USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
-      "url": "https://www.twz.com/uncategorized/usaf-fighter-drones-flying-1700-miles-unescorted-across-the-country-is-a-big-deal",
-      "source": "The War Zone (TWZ)",
-      "category": "Defensa / Inteligencia militar",
-      "region": "Estados Unidos / Global",
-      "published_at": "2026-12-09T20:58:55+00:00",
-      "summary": "The Air Force's Collaborative Combat Drones deploying across the country on their own has significant future operational implications. The post USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal appeared first on TWZ .",
-      "type": "article",
-      "tags": [
-        "defensa_militar"
-      ],
-      "cves": [],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-10T04:10:38+00:00",
-      "sectors": [
-        "publico",
-        "defensa"
-      ],
-      "related_sources": [
-        "The War Zone (TWZ)"
-      ]
-    },
-    {
       "id": "035a01db72b8ac1e576b",
       "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
       "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco+Security+Advisory%26vs_cat%3DSecurity+Intelligence%26vs_type%3DRSS%26vs_p%3DVulnerabilities+in+Node.js+and+Brotli+Affecting+Cisco+Products%3A+October+2026%26vs_k%3D1",
@@ -232973,12 +233099,12 @@
       "source": "The War Zone (TWZ)",
       "url": "https://www.twz.com/feed",
       "ok": true,
-      "count": 34,
+      "count": 33,
       "error": null,
-      "checked_at": "2026-12-19T20:33:24+00:00",
+      "checked_at": "2026-12-19T23:34:57+00:00",
       "http_status": 200,
       "last_published_at": "2026-12-19T18:04:16+00:00",
-      "duration_ms": 473
+      "duration_ms": 277
     },
     {
       "source": "CyberScoop",
@@ -233129,10 +233255,10 @@
       "ok": true,
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-19T20:33:44+00:00",
+      "checked_at": "2026-12-19T23:35:16+00:00",
       "http_status": 200,
-      "last_published_at": "2026-12-19T18:14:05+00:00",
-      "duration_ms": 165
+      "last_published_at": "2026-12-19T22:58:20+00:00",
+      "duration_ms": 73
     },
     {
       "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
@@ -233183,38 +233309,36 @@
       "source": "CVE List V5 — catálogo oficial (cambios recientes)",
       "url": "https://raw.githubusercontent.com/CVEProject/cvelistV5/main/cves/delta.json",
       "ok": true,
-      "count": 25,
-      "error": "Lote limitado a 25 de 31 registros CVE.",
-      "checked_at": "2026-12-19T20:34:03+00:00",
+      "count": 2,
+      "error": null,
+      "checked_at": "2026-12-19T23:35:34+00:00",
       "http_status": 200,
-      "batch_fetch_time": "2026-12-19T18:35:58.752Z",
-      "records_seen": 31,
-      "records_checked": 25,
+      "batch_fetch_time": "2026-12-19T23:30:17.050Z",
+      "records_seen": 2,
+      "records_checked": 2,
       "skipped_outside_lookback": 0,
-      "partial": true,
-      "duration_ms": 533,
-      "stale_data": true,
-      "last_success_at": "2026-12-19T17:41:46+00:00"
+      "partial": false,
+      "duration_ms": 56
     },
     {
       "source": "FIRST EPSS",
       "url": "https://api.first.org/data/v1/epss",
       "ok": true,
-      "count": 3507,
+      "count": 3506,
       "error": null,
-      "checked_at": "2026-12-19T20:34:04+00:00",
-      "cves_requested": 2,
-      "epss_checked_at": "2026-12-19T20:34:04+00:00",
-      "duration_ms": 315
+      "checked_at": "2026-12-19T23:35:35+00:00",
+      "cves_requested": 14,
+      "epss_checked_at": "2026-12-19T23:35:35+00:00",
+      "duration_ms": 169
     }
   ],
   "notice": "Información recopilada de fuentes públicas. Verifica siempre el informe original. La presencia de una publicación no implica que todos sus datos estén confirmados.",
   "stats": {
-    "items_before_deduplication": 7186,
-    "items_after_deduplication": 7130,
-    "items_published": 7130,
+    "items_before_deduplication": 7162,
+    "items_after_deduplication": 7135,
+    "items_published": 7135,
     "items_stale_preserved": 28,
-    "sources_ok": 31,
+    "sources_ok": 32,
     "sources_total": 34
   }
 }
