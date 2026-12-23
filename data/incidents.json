@@ -1,7 +1,1552 @@
 {
-  "generated_at": "2026-12-22T21:30:19+00:00",
-  "last_checked_at": "2026-12-22T21:30:19+00:00",
+  "generated_at": "2026-12-23T01:47:26+00:00",
+  "last_checked_at": "2026-12-23T01:47:26+00:00",
   "items": [
+    {
+      "id": "fdfed1832868e0d9ee00",
+      "title": "Quiz Master Next <= 11.1.2 - Missing Authorization",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-137310",
+      "source": "CVE List V5 — catálogo oficial (cambios recientes)",
+      "category": "Vulnerabilidades (CVE Program)",
+      "region": "Global",
+      "published_at": "2026-12-23T01:25:15+00:00",
+      "summary": "The Quiz and Survey Master (QSM) – Quiz Maker & Survey Maker plugin for WordPress is vulnerable to unauthorized access due to a missing capability check on the qsm_load_all_quiz_questions_ajax AJAX handler in all versions up to, and including, 11.1.2. This makes it possible for authenticated attackers, with Subscriber-level access and above, to dump all quiz questions.",
+      "type": "vulnerability",
+      "tags": [
+        "general"
+      ],
+      "cves": [
+        "CVE-2026-137310"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:25+00:00",
+      "cvss": 4.3,
+      "severity": "MEDIUM",
+      "kev": false,
+      "vendor": "expresstech",
+      "product": "Quiz and Survey Master (QSM) – Quiz Maker & Survey Maker",
+      "cve_record_url": "https://www.cve.org/CVERecord?id=CVE-2026-137310",
+      "related_sources": [
+        "CVE List V5 — catálogo oficial (cambios recientes)"
+      ]
+    },
+    {
+      "id": "7274e254b2a25b3b2bf4",
+      "title": "CVE-2026-157172 - NASA CryptoLib TM Security Processing crypto_tm.c Crypto_TM_Do_Decrypt integer underflow",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-157172",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:45:16+00:00",
+      "summary": "CVE ID : CVE-2026-157172 Published : 2026년 12월 23일 12:45 오전 | 23분 ago Description : A vulnerability has been found in NASA CryptoLib up to 1.5.1. This impacts the function Crypto_TM_Do_Decrypt of the file src/core/crypto_tm.c of the component TM Security Processing. Such manipulation leads to integer underflow. The attack can be executed remotely. The exploit has been disclosed to the public and may be used. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-157172"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "911f250a31dc7ff9fd73",
+      "title": "CVE-2026-149790 - Mail::Make::Entity versions before 0.24.0 for Perl allow an attachment filename to add Content-Type parameters",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149790",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:43:10+00:00",
+      "summary": "CVE ID : CVE-2026-149790 Published : 2026년 12월 23일 12:43 오전 | 25분 ago Description : Mail::Make::Entity versions before 0.24.0 for Perl allow an attachment filename to add Content-Type parameters. Mail::Make is a strict, fluent MIME email builder. build copies the filename into the Content-Type name parameter, and a value already wrapped in double quotes is written unescaped. The filename \"invoice.pdf\"; name=\"invoice.exe\" produces a second name parameter. An attacker who chooses an attachment filename can add a name or name* parameter with a different extension, or a charset parameter. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-149790"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "78ff5117e0ebc01fd033",
+      "title": "CVE-2026-149789 - Mail::Make::Entity versions before 0.24.0 for Perl leave an encoded copy of every file attachment in the shared temporary directory",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149789",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:42:54+00:00",
+      "summary": "CVE ID : CVE-2026-149789 Published : 2026년 12월 23일 12:42 오전 | 25분 ago Description : Mail::Make::Entity versions before 0.24.0 for Perl leave an encoded copy of every file attachment in the shared temporary directory. Mail::Make is a strict, fluent MIME email builder. encode_body writes the base64 or quoted-printable encoding of each attachment read from a file to a new temporary file. The file is created with mode 0666 less the umask, which is world-readable under the common umask 022, and is never removed. Local users can read the attachments an application sends, after the message has been sent. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-149789"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "fb45d40a821e682f08ea",
+      "title": "CVE-2026-149788 - Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149788",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:42:37+00:00",
+      "summary": "CVE ID : CVE-2026-149788 Published : 2026년 12월 23일 12:42 오전 | 25분 ago Description : Mail::Make versions before 0.24.0 for Perl disclose the Bcc list in a nested MIME part when a single-part message is rendered before another part is added. Mail::Make is a strict, fluent MIME email builder. For a message with one part, as_entity uses the stored part as the top entity and adds every message header to it, Bcc included. A part added later, such as with attach, wraps the stored part in a new multipart entity, and smtpsend removes Bcc only from the new top entity. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-149788"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "8b373bda1fc03ae43fd7",
+      "title": "CVE-2026-149787 - Mail::Make::GPG versions before 0.24.0 for Perl pass recipients starting with a dash to gpg as options when fetching keys with AutoFetch",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149787",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:42:22+00:00",
+      "summary": "CVE ID : CVE-2026-149787 Published : 2026년 12월 23일 12:42 오전 | 25분 ago Description : Mail::Make::GPG versions before 0.24.0 for Perl pass recipients starting with a dash to gpg as options when fetching keys with AutoFetch. Mail::Make is a strict, fluent MIME email builder. With AutoFetch and KeyServer set, gpg_encrypt and gpg_sign_encrypt run gpg --locate-keys for each recipient, with no -- before the address. A value such as --status-file=/path/x@example.com is valid local-part text and can pass an address check. An attacker who chooses a recipient address can create or truncate files the application can write, or send the key lookup to a server of their choice. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-149787"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "e8a6c30d6d7ae75c4f35",
+      "title": "CVE-2026-149786 - Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149786",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:42:09+00:00",
+      "summary": "CVE ID : CVE-2026-149786 Published : 2026년 12월 23일 12:42 오전 | 26분 ago Description : Mail::Make versions before 0.24.0 for Perl disclose the Bcc list to all recipients of mail signed or encrypted with smime_sign, smime_encrypt or smime_sign_encrypt. Mail::Make is a strict, fluent MIME email builder. The S/MIME methods serialise the whole message, Bcc header included, before signing or encrypting it. smtpsend removes Bcc before sending, but for S/MIME output this changes only a parsed copy of the headers, and the original bytes are sent. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-149786"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "03cba9743c295c9b705a",
+      "title": "CVE-2026-149785 - Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149785",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:41:55+00:00",
+      "summary": "CVE ID : CVE-2026-149785 Published : 2026년 12월 23일 12:41 오전 | 26분 ago Description : Mail::Make versions before 0.24.0 for Perl send mail to addresses hidden in a display name in smtpsend. Mail::Make is a strict, fluent MIME email builder. smtpsend takes the envelope recipients from every in the To, Cc and Bcc headers, and the envelope sender from the first in From, without parsing the addresses. A header such as \"Alice \" names one mailbox, but smtpsend sends the message to both addresses. An attacker who chooses the display name of an address, such as in a sign-up or contact form, can receive copies of mail sent to someone else and set the envelope sender that receives bounces. Mail clients show only the intended recipient. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-149785"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "69f90e29c3c6c3a2ee5b",
+      "title": "CVE-2026-149784 - Mail::Make versions from 0.23.0 before 0.24.0 for Perl attach local files and internal URLs named in HTML to outgoing mail in html_to_inline and url_to_inline",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149784",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:41:40+00:00",
+      "summary": "CVE ID : CVE-2026-149784 Published : 2026년 12월 23일 12:41 오전 | 26분 ago Description : Mail::Make versions from 0.23.0 before 0.24.0 for Perl attach local files and internal URLs named in HTML to outgoing mail in html_to_inline and url_to_inline. Mail::Make is a strict, fluent MIME email builder. html_to_inline and url_to_inline fetch every image and background URL in the HTML and attach the content as an inline part. A file:// URL is read from local disk, and an http:// or https:// URL is fetched from any host, whatever the origin of the page. Whoever writes the HTML, such as a page passed to url_to_inline or a user-authored template passed to html_to_inline, can embed files readable by the application and responses from internal HTTP services in the mail. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-149784"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "99188852689e4b12c03f",
+      "title": "CVE-2026-157171 - NASA CryptoLib crypto_aos.c Crypto_AOS_ProcessSecurity integer underflow",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-157171",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:30:11+00:00",
+      "summary": "CVE ID : CVE-2026-157171 Published : 2026년 12월 23일 12:30 오전 | 38분 ago Description : A flaw has been found in NASA CryptoLib up to 1.5.1. This affects the function Crypto_AOS_ProcessSecurity of the file src/core/crypto_aos.c. This manipulation causes integer underflow. Remote exploitation of the attack is possible. The exploit has been published and may be used. Upgrading to version 1.5.2 mitigates this issue. Patch name: 36062d759f5460a89dbc35749f721c8ae5a21312. It is suggested to upgrade the affected component. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-157171"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "a90a559a7db8bba0e1dd",
+      "title": "CVE-2026-102750 - Tcpreplay: KHIAL Interface Static Buffer Overflow",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-102750",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:25:13+00:00",
+      "summary": "CVE ID : CVE-2026-102750 Published : 2026년 12월 23일 12:25 오전 | 43분 ago Description : Tcpreplay is a suite of pcap tools for *NIX and Windows. In versions 4.5.3 and earlier, and version 4.6.0-beta1, when Tcpreplay replays a capture through the KHIAL interface, its send path does not account for the space already occupied by the packet header before copying oversized packet data. Processing such a capture can overflow a static buffer, corrupt adjacent state, and crash the program. The overrun can affect adjacent statically allocated variables. The KHIAL interface is not a default configuration; it must be manually specified or the khial kernel module must be installed. Versions 4.5.4 and 4.6.0-beta2 fix the issue. Severity: 6.6 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-102750"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "fb6829402b1655857f81",
+      "title": "CVE-2026-140326 - CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-140326",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:23:52+00:00",
+      "summary": "CVE ID : CVE-2026-140326 Published : 2026년 12월 23일 12:23 오전 | 44분 ago Description : CHI::Driver versions before 0.63 for Perl allow different keys to share a cache entry via inconsistent UTF-8 encoding in transform_key. CHI::Driver is the base class for all CHI cache drivers. A key is encoded as UTF-8 only when it contains a character above 0xFF, and any other string is used unchanged. A key with such a character therefore maps to the same entry as the Latin-1 string made of its UTF-8 bytes. For example, U+0121 and the two-character string U+00C4 U+00A1 are the same key. Where keys are built from user-chosen strings such as account names, an attacker who picks a colliding name can read or overwrite another user's cached data. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-140326"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "759e3b401a95ffecd232",
+      "title": "CVE-2026-140325 - CHI::Driver::File versions before 0.62 for Perl allow local users to read or plant cached values via a shared default directory",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-140325",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:23:37+00:00",
+      "summary": "CVE ID : CVE-2026-140325 Published : 2026년 12월 23일 12:23 오전 | 44분 ago Description : CHI::Driver::File versions before 0.62 for Perl allow local users to read or plant cached values via a shared default directory. CHI::Driver::File is the file-based cache driver for the CHI caching interface. When root_dir is not set, the cache is kept in chi-driver-file under the system temporary directory, the same path for every user. Directories and files are created with modes 0775 and 0666 before the umask is applied, and an existing directory is used without checking who owns it. A local user can read the values cached by another user's application where the umask permits it. A local user who creates the directory first can also choose the values that the application reads from its cache. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-140325"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "fa50a8cbb2af0ce9ad8c",
+      "title": "CVE-2026-140324 - CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited cache",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-140324",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:23:22+00:00",
+      "summary": "CVE ID : CVE-2026-140324 Published : 2026년 12월 23일 12:23 오전 | 44분 ago Description : CHI::Driver::Memory versions before 0.62 for Perl allow memory exhaustion via lookups of missing keys in a size-limited cache. CHI::Driver::Memory is the in-process memory cache driver for the CHI caching interface. When max_size or is_size_aware is set, fetch() records a last-used time for every key looked up, whether or not the key is in the cache. The record holds the full key, does not count towards max_size, and is not deleted by clear(). The RawMemory driver inherits the same code. An attacker who can choose the keys that an application looks up, such as session identifiers or URLs, can grow the memory of the process without limit. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-140324"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "8732737d3bebfc3b50ca",
+      "title": "CVE-2026-140323 - CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains wide characters or is too long",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-140323",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:23:09+00:00",
+      "summary": "CVE ID : CVE-2026-140323 Published : 2026년 12월 23일 12:23 오전 | 45분 ago Description : CHI::Driver versions before 0.62 for Perl leave cache entries valid after expire when the key is a reference, contains wide characters or is too long. CHI::Driver is the base class for all CHI cache drivers. Entries are stored under a transformed key: references are serialized, strings with characters above 0xFF are encoded as UTF-8, and keys longer than max_key_length (248 for the File driver) are digested. expire() finds the entry by its transformed key but writes the new expiration time back under the original key, so the stored entry is unchanged. By default a failed write is only logged. The busy_lock option of get() has the same fault. The RawMemory driver is not affected, because it updates the stored object directly. An application that revokes a cached session or permission with expire() continues to accept it until its original expiration time. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-140323"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "35f6cb85f4b82f35129a",
+      "title": "CVE-2026-140322 - CHI::Driver::File versions before 0.62 for Perl can return another key's cached value when forked processes write to the cache concurrently",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-140322",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:22:52+00:00",
+      "summary": "CVE ID : CVE-2026-140322 Published : 2026년 12월 23일 12:22 오전 | 45분 ago Description : CHI::Driver::File versions before 0.62 for Perl can return another key's cached value when forked processes write to the cache concurrently. CHI::Driver::File is the file-based cache driver for the CHI caching interface. Each value is written to a temporary file and then renamed into place. The temporary name comes from a UUID and a counter held in memory, and a process that has already written to a File cache passes both on when it forks, so its children generate the same sequence of names. Two children storing different keys in the same directory at the same time can write to one temporary file, which is then renamed to only one of the keys. Neither set() call reports an error. In a preforking application, a user can be served another user's cached data, such as a session or an authorization result. Severity: 0.0 | NA Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-140322"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "f5743831bd91dc328955",
+      "title": "CVE-2026-158357 - GNOME libgxps through 0.3.2 Integer Overflow via gxps_archive_read_entry",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158357",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:04+00:00",
+      "summary": "CVE ID : CVE-2026-158357 Published : 2026년 12월 23일 12:19 오전 | 49분 ago Description : GNOME libgxps through 0.3.2 contains an integer overflow vulnerability in gxps_archive_read_entry() that allows attackers to wrap the guint buffer_size during unsized ZIP entry reads. Attackers can supply a crafted XPS file with a data-descriptor entry decompressing to 4 GiB, causing an out-of-bounds memcpy() that crashes applications like Evince or xpstopng. Severity: 6.8 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158357"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "2fa467a0bfd154abcc54",
+      "title": "CVE-2026-158356 - GNOME libgxps through 0.3.2 Denial of Service via gxps_archive_read_entry",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158356",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:04+00:00",
+      "summary": "CVE ID : CVE-2026-158356 Published : 2026년 12월 23일 12:19 오전 | 49분 ago Description : GNOME libgxps through 0.3.2 contains a memory allocation with excessive size vulnerability in gxps_archive_read_entry() that passes uncapped ZIP entry sizes to g_malloc(). Attackers can supply a crafted XPS file declaring a huge entry size, such as in a ZIP64 extra field, to abort applications like Evince or xpstopng. Severity: 6.8 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158356"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "4f4b3a9877c2b7fbd371",
+      "title": "CVE-2026-158355 - Forgejo before 15.0.14, through 16.0.7, and before 17.0.4 Branch Protection Bypass via Quoted Filenames",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158355",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:04+00:00",
+      "summary": "CVE ID : CVE-2026-158355 Published : 2026년 12월 23일 12:19 오전 | 49분 ago Description : Forgejo before 15.0.14, through 16.0.7, and before 17.0.4 contains an incorrect authorization vulnerability in GetAffectedFiles() that returns C-quoted paths which CheckFileProtection() fails to match against protected file patterns. Collaborators with write access can push or merge commits with filenames containing double quotes, backslashes, or control bytes to modify protected files such as CI workflows on protected branches. Severity: 7.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158355"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "dd09f53f2337fd75154f",
+      "title": "CVE-2026-158339 - F Prime 4.3.0 through 4.4.2 Path Traversal via CFDP Metadata PDU Filename",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158339",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:04+00:00",
+      "summary": "CVE ID : CVE-2026-158339 Published : Dec. 23, 2026, 12:19 a.m. | 25 minutes ago Description : NASA F Prime 4.3.0 through 4.4.2 contains a path traversal vulnerability in the Svc::Ccsds::CfdpManager receive path that allows attackers to write files outside intended directories by supplying crafted destination filenames. Attackers able to send CFDP PDUs on the uplink can include '../' sequences or absolute paths in Metadata PDU destination filenames to create or overwrite arbitrary files writable by the flight software process. Severity: 9.1 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158339"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "57ffbd3751afc9a17c02",
+      "title": "CVE-2026-158338 - zip-a-folder 2.0.0 before 7.0.1 Path Traversal via collectGlobEntries Glob Pattern",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158338",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:04+00:00",
+      "summary": "CVE ID : CVE-2026-158338 Published : Dec. 23, 2026, 12:19 a.m. | 25 minutes ago Description : zip-a-folder 2.0.0 before 7.0.1 contains a path traversal vulnerability in collectGlobEntries() that allows attackers controlling the source argument to package files outside the working directory. Attackers can supply absolute or '..' glob patterns to zip(), tar() or sevenZip() to disclose any file readable by the Node.js process. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158338"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "0e9859134c8925cb1f65",
+      "title": "CVE-2026-158337 - custom-merge through 1.0.0 Prototype Pollution via __proto__ in merge()",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158337",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:03+00:00",
+      "summary": "CVE ID : CVE-2026-158337 Published : 2026년 12월 23일 12:19 오전 | 49분 ago Description : custom-merge through 1.0.0 contains a prototype pollution vulnerability in the merge() function of createMerger() that allows attackers to modify Object.prototype via __proto__ keys. Attackers can supply a JSON-parsed merge source with an own __proto__ key to inject inherited properties process-wide, causing logic bypass or denial of service. Severity: 7.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158337"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "3e34d231f7f36b9503c4",
+      "title": "CVE-2026-158336 - Twenty before 2.74.0 Invitation Takeover via Unverified Email Registration",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158336",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:03+00:00",
+      "summary": "CVE ID : CVE-2026-158336 Published : Dec. 23, 2026, 12:19 a.m. | 25 minutes ago Description : Twenty before 2.74.0 contains an improper authentication vulnerability in workspace invitation handling that allows unauthenticated attackers to claim pending invitations by registering the invitee's email when email verification is not required. Attackers can obtain the personalInviteToken from signUp, signIn or currentUser responses and redeem it via signUpInWorkspace or password sign-in to join the workspace with the invitation's role. Severity: 9.1 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158336"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "40c0a40b52dc3bb808e0",
+      "title": "CVE-2026-158335 - Gravitee API Management before 4.10.35, 4.11.32, 4.12.26, and 4.13.2 RCE via SpEL Injection",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158335",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:03+00:00",
+      "summary": "CVE ID : CVE-2026-158335 Published : Dec. 23, 2026, 12:19 a.m. | 25 minutes ago Description : Gravitee API Management before 4.10.35, 4.11.x before 4.11.32, 4.12.x before 4.12.26, and 4.13.x before 4.13.2 contains an expression language injection vulnerability in PlanBasedAuthenticationHandler.canHandleSelectionRule() allowing plan managers to execute code. Users with API OWNER plan management rights can store SpEL selection rules invoking T(java.lang.Runtime).getRuntime().exec(), which the Gateway evaluates on any request, executing OS commands as the Gateway service account. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158335"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "e88b814b6936c4beef57",
+      "title": "CVE-2026-158315 - Cube: SQL injection via query time zones in the legacy SQL planner",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158315",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:03+00:00",
+      "summary": "CVE ID : CVE-2026-158315 Published : Dec. 23, 2026, 12:19 a.m. | 25 minutes ago Description : Cube is a semantic layer for building data applications. The legacy SQL planner in versions prior to 1.4.5, 1.6.73, and 1.7.24 does not adequately validate query time-zone values before using them to generate SQL. An authenticated user can alter the generated SQL, potentially reading unauthorized data or disrupting service, depending on the data source and its permissions. Tesseract is not affected by this flaw. Version 1.4.5, 1.6.73, and 1.7.24 contain a fix. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158315"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "4c007cacf8c1f0d34961",
+      "title": "CVE-2026-158314 - Cube: Denial of service in the PostgreSQL-compatible SQL API",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158314",
+      "source": "CVEFeed.io — Últimas CVE",
+      "category": "Vulnerabilidades",
+      "region": "Global",
+      "published_at": "2026-12-23T00:19:03+00:00",
+      "summary": "CVE ID : CVE-2026-158314 Published : 2026년 12월 23일 12:19 오전 | 49분 ago Description : Cube is a semantic layer for building data applications. Prior to versions 1.4.4, 1.6.70, and 1.7.11, when its PostgreSQL-compatible SQL API is enabled and reachable, Cube can allocate excessive memory while processing network messages. An unauthenticated remote client can make the service unavailable. The extent of the disruption depends on deployment resource limits. Versions 1.4.4, 1.6.70, and 1.7.11 contain a fix. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158314"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — Últimas CVE"
+      ]
+    },
+    {
+      "id": "65fe6aa372ca2b6927d1",
+      "title": "CVE-2026-158328 - SGLang through 1.0.1 Denial of Service via input_embeds on Qwen3-VL Models",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158328",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:42+00:00",
+      "summary": "CVE ID : CVE-2026-158328 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : SGLang through 1.0.1 contains a denial of service vulnerability in ModelRunner._extend_forward_kwargs() that passes input_embeds to Qwen3VLForConditionalGeneration.forward(), which lacks that parameter. Unauthenticated attackers can send a single POST /generate request with input_embeds to a Qwen3-VL or Qwen3.5 server using --disable-radix-cache, raising an uncaught TypeError that terminates the server. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158328"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "c922780ade9c762514bb",
+      "title": "CVE-2026-158327 - SGLang before 1.0.1 Denial of Service via token_indices_to_pool with LoRA lm_head",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158327",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:42+00:00",
+      "summary": "CVE ID : CVE-2026-158327 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : SGLang before 1.0.1 contains a denial of service vulnerability in get_lm_head_pruned_lens() that ignores the prefill-only token_indices_to_pool path when computing LoRA lm_head row counts. Unauthenticated attackers can send prefill-only POST /generate requests with multiple token_indices_to_pool positions to trigger an uncaught scheduler RuntimeError that terminates LoRA-enabled servers. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158327"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "b6dc77206f5a4fd22174",
+      "title": "CVE-2026-158299 - DStarGateway 0.5 through 1.0 Denial of Service via Oversized NAT Traversal Port",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158299",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:41+00:00",
+      "summary": "CVE ID : CVE-2026-158299 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : DStarGateway 0.5 through 1.0 contains an uncaught exception vulnerability in CStringUtils::stringToPort() that allows remote unauthenticated ircDDB users to crash the gateway with oversized port values. Attackers can send a NATTRAVERSAL_DEXTRA or NATTRAVERSAL_DPLUS private message with a port of 4294967296 or more, triggering an unhandled boost::bad_lexical_cast that terminates the gateway process. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158299"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "f903542de5703f13335c",
+      "title": "CVE-2026-158298 - ovos-tts-plugin-cotovia before 0.5.1a1 OS Command Injection via get_tts()",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158298",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:41+00:00",
+      "summary": "CVE ID : CVE-2026-158298 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : ovos-tts-plugin-cotovia before 0.5.1a1 contains an OS command injection vulnerability in CotoviaTTSPlugin.get_tts() that interpolates the text to synthesize into a shell command run with subprocess.call(shell=True). Attackers who control spoken text, such as unauthenticated ovos-tts-server clients, can include $() or backtick command substitution to execute commands as the TTS process user. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158298"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "bf043550918843d80398",
+      "title": "CVE-2026-158296 - cardiac-geometries before 1.1.9 Code Injection via eval() in Geometry.from_file()",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158296",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:41+00:00",
+      "summary": "CVE ID : CVE-2026-158296 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : cardiac-geometries before 1.1.9 contains an eval injection vulnerability in populate_data(), Geometry.from_folder(), and load_microstructure() that passes HDF5 function signature attributes to eval(). Attackers can supply a crafted geometry .h5 file with malicious signature attributes to execute arbitrary Python code as the user who loads it. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158296"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "7f2835dd8995b4c2558c",
+      "title": "CVE-2026-158295 - biobb_common before 5.4.1 OS Command Injection via Zip Member Names in unzip_top()",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158295",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:40+00:00",
+      "summary": "CVE ID : CVE-2026-158295 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : biobb_common before 5.4.1 contains an OS command injection vulnerability in unzip_list() and unzip_top() that allows attackers to execute shell commands via crafted zip member names. Attackers can supply topology or trajectory zips with shell metacharacters in member names, which CmdWrapper.launch() runs unquoted with shell=True when biobb_gromacs blocks process them. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158295"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "7cb00c691fc2e343ab3f",
+      "title": "CVE-2026-158294 - py_mesa_reader before 0.4.1 Code Injection via eval() in MesaData",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158294",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:40+00:00",
+      "summary": "CVE ID : CVE-2026-158294 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : py_mesa_reader before 0.4.1 contains an eval injection vulnerability in MesaData.read_log_data() and read_model_data() that passes MESA file header values to eval(). Attackers can supply a crafted MESA LOGS directory, history.data, profile, or .mod model file to execute Python code as the user loading it. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158294"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "37e9c86ae57e88f69d28",
+      "title": "CVE-2026-158293 - deflacue before 2.1.1 OS Command Injection via Cue Sheet Metadata",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158293",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:40+00:00",
+      "summary": "CVE ID : CVE-2026-158293 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : deflacue before 2.1.1 contains an OS command injection vulnerability in Deflacue.sox_extract_audio() and Deflacue._process_command() that allows attackers to execute commands via crafted cue sheet metadata. Attackers can embed shell syntax such as $(...) in fields like TITLE, which are passed in --add-comment arguments to subprocess.Popen with shell=True, executing commands as the splitting user. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158293"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "ce84cad0d43976588cff",
+      "title": "CVE-2026-158292 - jaxkineticmodel before 0.0.5 Code Injection via SBML Event Trigger",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158292",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:40+00:00",
+      "summary": "CVE ID : CVE-2026-158292 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : jaxkineticmodel before 0.0.5 contains a code injection vulnerability in get_events_dictionary() that allows attackers to execute code by passing SBML event trigger text to sympy.sympify(). Attackers can supply a crafted SBML Level 2 model whose trigger MathML calls builtins like eval and chr, executing code as the user loading it with SBMLModel(). Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158292"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "49ef35e4edd6ba77102c",
+      "title": "CVE-2026-158291 - pydantic-avro before 0.13.1 Code Injection via avro_to_pydantic Generated Code",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158291",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:40+00:00",
+      "summary": "CVE ID : CVE-2026-158291 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : pydantic-avro before 0.13.1 contains a code injection vulnerability in the avro_to_pydantic code generator that allows attackers to inject Python code through unvalidated Avro record, enum, symbol, and field names. Attackers who control a converted Avro schema can embed Python statements in names, which execute when the generated model module is imported. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158291"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "a4de326aec640ca8637a",
+      "title": "CVE-2026-158289 - LUNAR before commit a9ef88c Code Injection via nuttered_eval() in cif2lmp.py",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158289",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:39+00:00",
+      "summary": "CVE ID : CVE-2026-158289 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : LUNAR before commit a9ef88c contains a code injection vulnerability in nuttered_eval() in src/cif2lmp.py that passes CIF symmetry operation entries to eval(). Attackers can supply a crafted .cif file with malicious _symmetry_equiv_pos_as_xyz entries that use Python attribute traversal to reach os.system and execute commands as the processing user. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158289"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "8642f4e9e7c5f595be13",
+      "title": "CVE-2026-158288 - graphql-docs 6.0.0 before 6.0.1 Path Traversal via /assets/ Route",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158288",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:39+00:00",
+      "summary": "CVE ID : CVE-2026-158288 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : graphql-docs 6.0.0 before 6.0.1 contains a path traversal vulnerability in GraphQLDocs::App#serve_asset that allows unauthenticated attackers to read files outside the layouts/assets directory. Attackers can request /assets/ paths containing ../ sequences to read any file accessible to the Rack server process. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158288"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "109d85dc92fc3c6ef4ea",
+      "title": "CVE-2026-158286 - @metaharness/darwin 0.13.0 before 0.16.1 Tier-2 Sandbox Network Bypass via console",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158286",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:39+00:00",
+      "summary": "CVE ID : CVE-2026-158286 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : @metaharness/darwin 0.13.0 before 0.16.1 contains a protection mechanism failure in the Tier-2 agent sandbox, where removeAmbientCapabilities() strips fetch and WebSocket but leaves console in scope. Attackers with a malicious variant evaluated in the sandbox can reach stdio streams via console._stdout to open outbound TCP connections to metadata endpoints or internal services. Severity: 8.9 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158286"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "86657a198e138cd1d309",
+      "title": "CVE-2026-158282 - OverblogGraphQLBundle before 1.11.0 Authorization Bypass via Promise-Returning Access Check",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158282",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:38+00:00",
+      "summary": "CVE ID : CVE-2026-158282 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : OverblogGraphQLBundle before 1.11.0 contains an incorrect authorization vulnerability in AccessResolver::processFilter() that treats promise-returning hasAccess() results as truthy in non-strict mode. Attackers who can query fields protected by access expressions referencing object can read protected scalar values, list items, and connection edges even when the promise resolves to false. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158282"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "ce84631193f571bd0763",
+      "title": "CVE-2026-158278 - Outstatic 1.5.0-canary.0 before 2.2.6 XSS via Media Route Content-Type",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158278",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:37+00:00",
+      "summary": "CVE ID : CVE-2026-158278 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : Outstatic 1.5.0-canary.0 before 2.2.6 contains a cross-site scripting vulnerability in the /api/outstatic/media/* route that serves fetched GitHub files without Content-Type or CSP headers. Attackers can send signed-in editors a media link to attacker-hosted HTML or SVG files, executing script that steals the editor's session and repo-scoped GitHub token. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158278"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "c51fbf6418c7e8683424",
+      "title": "CVE-2026-158276 - Tunarr before 2026.12.1 Arbitrary File Deletion via Channel Icon Path Traversal",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158276",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:37+00:00",
+      "summary": "CVE ID : CVE-2026-158276 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : Tunarr before 2026.12.1 contains a path traversal vulnerability in extractLocalUploadFilename() and deleteIfLocalAndCleared() in iconUtil.ts that allows unauthenticated attackers to delete files by abusing unvalidated backslash sequences. On Windows, attackers can set a channel icon path through the channel update API using backslash traversal, then clear the icon to delete any file writable by the server process. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158276"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "076e8c888e8ff569d57c",
+      "title": "CVE-2026-158273 - serverless-aws-static-file-handler before 5.0.4 Path Traversal via StaticFileHandler.get()",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158273",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:36+00:00",
+      "summary": "CVE ID : CVE-2026-158273 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : serverless-aws-static-file-handler before 5.0.4 contains a path traversal vulnerability in StaticFileHandler.get() that joins request paths onto clientFilesPath without containment checks. Unauthenticated attackers can send request paths containing ../ sequences to read files accessible to the Lambda function, including application source code and bundled secrets. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158273"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "dde4cb3baa620e33261b",
+      "title": "CVE-2026-158271 - rConfig Core 8.0.0 before 8.3.10 and Pro before 8.5.1 XSS via Vue Template Injection",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158271",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:36+00:00",
+      "summary": "CVE ID : CVE-2026-158271 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : rConfig Core 8.0.0 before 8.3.10 and rConfig Pro 8.0.0 before 8.5.1 contain a cross-site scripting vulnerability via client-side Vue template injection on sign-in pages, allowing attackers to execute script in victims' browsers. Authenticated users can store Vue expressions in the login banner via PATCH /api/settings/banner/1, and unauthenticated attackers can craft /password/reset/{token} links to steal sign-in credentials and act within victim sessions. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158271"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "1b86cb79271a301a2dff",
+      "title": "CVE-2026-158270 - rConfig Core 8.0.0 before 8.3.9 Improper Certificate Validation in SAML2 Metadata Retrieval",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158270",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:36+00:00",
+      "summary": "CVE ID : CVE-2026-158270 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : rConfig Core 8.0.0 before 8.3.9 contains an improper certificate validation vulnerability in SocialiteController::redirect() that disables TLS verification when downloading SAML2 identity provider metadata. Network-positioned attackers can serve metadata containing a signing certificate they control to forge SAML sign-ins as any SSO-linked account, including administrators. Severity: 9.1 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158270"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "93ffe550c8d8a100ad67",
+      "title": "CVE-2026-158267 - Cdrkit through 1.1.11 isoinfo Global Buffer Overflow via Rock Ridge SL Records",
+      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158267",
+      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
+      "category": "Vulnerabilidades de alta severidad",
+      "region": "Global",
+      "published_at": "2026-12-22T23:18:35+00:00",
+      "summary": "CVE ID : CVE-2026-158267 Published : Dec. 22, 2026, 11:18 p.m. | 1 hour, 26 minutes ago Description : Cdrkit through 1.1.11 contains a global buffer overflow vulnerability in the parse_rr() function of isoinfo that allows attackers to overwrite global data by supplying oversized Rock Ridge SL symlink components. Attackers can craft an ISO 9660 image with excessive SL components, including CE continuation records, overflowing the 2048-byte xname buffer when listed with isoinfo -R to corrupt program state or crash isoinfo. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+      "type": "article",
+      "tags": [
+        "vulnerabilidad"
+      ],
+      "cves": [
+        "CVE-2026-158267"
+      ],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:47:07+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
+      ]
+    },
+    {
+      "id": "b72283fe0a5bb073fb5f",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026",
+      "source": "Unit 42",
+      "category": "Investigación de amenazas",
+      "region": "Global",
+      "published_at": "2026-12-22T23:00:48+00:00",
+      "summary": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42 .",
+      "type": "article",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:46:43+00:00",
+      "sectors": [
+        "publico",
+        "privado",
+        "defensa"
+      ],
+      "related_sources": [
+        "Unit 42"
+      ]
+    },
+    {
+      "id": "3782c87ddcdfed225286",
+      "title": "Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force",
+      "url": "https://www.twz.com/air/tranche-1-eurofighters-would-be-a-potent-but-painful-addition-to-ukraines-air-force",
+      "source": "The War Zone (TWZ)",
+      "category": "Defensa / Inteligencia militar",
+      "region": "Estados Unidos / Global",
+      "published_at": "2026-12-22T22:34:51+00:00",
+      "summary": "We examine the feasibility of Ukraine adding a ninth fast jet platform to its future air arm — the Tranche 1 Eurofighter Typhoon. The post Tranche 1 Eurofighters Would Be A Potent But Painful Addition To Ukraine’s Air Force appeared first on TWZ .",
+      "type": "article",
+      "tags": [
+        "defensa_militar"
+      ],
+      "cves": [],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:46:54+00:00",
+      "sectors": [
+        "publico",
+        "defensa"
+      ],
+      "related_sources": [
+        "The War Zone (TWZ)"
+      ]
+    },
+    {
+      "id": "cdadae4a364e7026b363",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records",
+      "source": "BleepingComputer",
+      "category": "Noticias de ciberseguridad",
+      "region": "Global",
+      "published_at": "2026-12-22T22:32:06+00:00",
+      "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "type": "article",
+      "tags": [
+        "filtracion"
+      ],
+      "cves": [],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:46:43+00:00",
+      "sectors": [
+        "publico",
+        "privado"
+      ],
+      "related_sources": [
+        "BleepingComputer"
+      ]
+    },
+    {
+      "id": "9e3fdc168c897673fc62",
+      "title": "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
+      "url": "https://www.twz.com/news-features/x-bat-vtol-fighter-drone-engine-test-shows-crucial-design-feature",
+      "source": "The War Zone (TWZ)",
+      "category": "Defensa / Inteligencia militar",
+      "region": "Estados Unidos / Global",
+      "published_at": "2026-12-22T22:11:30+00:00",
+      "summary": "A giant 'hole' on top of the fuselage is key to X-BAT's ambitious vertical takeoff and landing capability. The post X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature appeared first on TWZ .",
+      "type": "article",
+      "tags": [
+        "general"
+      ],
+      "cves": [],
+      "priority_score": 10,
+      "priority_label": "informativa",
+      "priority_basis": [
+        "clasificación inicial por defecto"
+      ],
+      "collected_at": "2026-12-23T01:46:54+00:00",
+      "sectors": [
+        "publico",
+        "defensa"
+      ],
+      "related_sources": [
+        "The War Zone (TWZ)"
+      ]
+    },
     {
       "id": "cc9af313d444f745a3c4",
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -28,410 +1573,6 @@
       ],
       "related_sources": [
         "BleepingComputer"
-      ]
-    },
-    {
-      "id": "8716ac8128e4715a4196",
-      "title": "Evidian Web Access Manager WebAuthn API Missing Authentication",
-      "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146670",
-      "source": "CVE List V5 — catálogo oficial (cambios recientes)",
-      "category": "Vulnerabilidades (CVE Program)",
-      "region": "Global",
-      "published_at": "2026-12-22T21:20:04+00:00",
-      "summary": "Missing authentication in the WebAuthn/FIDO2 REST API of Evidian Web Access Manager (WAM) in both on-premise and SaaS deployments. A remote attacker could register an attacker-controlled FIDO2 authenticator on an arbitrary existing account and then successfully authenticate as that user, leading to account takeover.",
-      "type": "vulnerability",
-      "tags": [
-        "general"
-      ],
-      "cves": [
-        "CVE-2026-146670"
-      ],
-      "priority_score": 45,
-      "priority_label": "media",
-      "priority_basis": [
-        "severidad crítica/CVSS ≥ 9"
-      ],
-      "collected_at": "2026-12-22T21:30:18+00:00",
-      "cvss": 9.8,
-      "severity": "CRITICAL",
-      "kev": false,
-      "vendor": "Evidian",
-      "product": "Web Access Manager, Web Access Manager (SaaS)",
-      "cve_record_url": "https://www.cve.org/CVERecord?id=CVE-2026-146670",
-      "related_sources": [
-        "CVE List V5 — catálogo oficial (cambios recientes)"
-      ]
-    },
-    {
-      "id": "9a619992afaf6333fb18",
-      "title": "CVE-2026-142621 - RCE in SQL Expressions via Memory Corruption",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-142621",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:33:01+00:00",
-      "summary": "CVE ID : CVE-2026-142621 Published : Dec. 22, 2026, 8:33 p.m. | 17 minutes ago Description : A race condition in Grafana's SQL expressions feature could corrupt memory in the Grafana server. A user with the Viewer role, or an anonymous visitor where anonymous access with the Viewer role is enabled, could submit a crafted SQL expression using a recursive common table expression in a grouped query, which could crash the Grafana server and could be used to execute arbitrary code as the Grafana process. SQL expressions are enabled by default from Grafana 13.1.0. Earlier affected versions are vulnerable only when the sqlExpressions feature toggle is enabled. Disabling the sqlExpressions feature toggle prevents the issue. Severity: 9.2 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-142621"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "1b33d4ee6280c809ca64",
-      "title": "CVE-2026-158192 - Agent-sandbox/agent-sandbox-rhel9-operator: kubernetes-sigs-agent-sandbox: potential privilege escalation due to olmv0 rbac role aggregation",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158192",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:24:46+00:00",
-      "summary": "CVE ID : CVE-2026-158192 Published : Dec. 22, 2026, 8:24 p.m. | 25 minutes ago Description : Source review identified potential unauthenticated cross-namespace access through Agent Sandbox's router. In the reviewed allow-all configuration, a caller able to reach the router can name another tenant's sandbox and proxy requests into it, including sandbox process-execution requests. This may bypass the sandbox network isolation that trusts the router as an authorized ingress source. Severity: 9.9 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-158192"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "d54fab68ba40f6cea6ce",
-      "title": "CVE-2026-77319 - Poweradmin: OIDC `sub` collation bypass in Poweradmin leading to account takeover",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-77319",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:35+00:00",
-      "summary": "CVE ID : CVE-2026-77319 Published : Dec. 22, 2026, 8:19 p.m. | 30 minutes ago Description : Poweradmin is a web-based DNS administration tool for PowerDNS server. In versions 4.1.0 to before 4.2.5 and from 4.3.0 to before 4.3.4, MySQL-backed OIDC account linking compares subject identifiers using a case- and accent-insensitive collation. A user who can authenticate to a connected provider with a distinct but collation-equivalent subject can be matched to another user's existing link and take over that local account. The reported bypass uses a valid OIDC login; it does not require forging an identity token. Versions 4.2.5 and 4.3.4 fix the issue. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-77319"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "0298706ead1e502bec7f",
-      "title": "CVE-2026-77229 - Camunda 8 Insecure Deserialization via Cluster Transport Kryo JavaSerializer",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-77229",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:35+00:00",
-      "summary": "CVE ID : CVE-2026-77229 Published : Dec. 22, 2026, 8:19 p.m. | 30 minutes ago Description : Camunda 8.9.0 before 8.9.18 and 8.10.0-alpha4 through 8.10.0-alpha5 contain an insecure deserialization vulnerability in the Zeebe cluster transport, where Namespaces.BASIC registers Kryo's JavaSerializer for the map entry type returned by Guava's Maps.immutableEntry. JavaSerializer delegates to java.io.ObjectInputStream, which ignores Kryo's registration allowlist, so any object graph nested in a map entry key or value is reconstructed despite setRegistrationRequired(true) on the SWIM gossip, cluster event, unicast and Raft paths. Attackers able to reach the unauthenticated cluster ports can send a crafted message that deserializes arbitrary classes and, combined with a gadget chain such as the bundled Commons Collections 3.1-RC1 library, can lead to code execution as the broker service account. Severity: 9.2 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-77229"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "591cf128878eab8db694",
-      "title": "CVE-2026-77209 - Flowable through 8.0.0 Authenticated SQL Injection via TableDataResource Sort Column",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-77209",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:34+00:00",
-      "summary": "CVE ID : CVE-2026-77209 Published : Dec. 22, 2026, 8:19 p.m. | 30 minutes ago Description : Flowable through 8.0.0 contains a SQL injection vulnerability in the management table data REST endpoint that concatenates the orderAscendingColumn and orderDescendingColumn parameters into the ORDER BY clause without validation. Authenticated attackers holding the access-rest-api privilege can execute arbitrary SQL against the engine database, which allows operating system command execution as the application user on the default H2 database. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-77209"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "2e9d23ad479d07f43dad",
-      "title": "CVE-2026-77208 - Flowable through 8.0.0 Authenticated RCE via REST Variable Deserialization",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-77208",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:34+00:00",
-      "summary": "CVE ID : CVE-2026-77208 Published : Dec. 22, 2026, 8:19 p.m. | 30 minutes ago Description : Flowable through 8.0.0 contains an insecure deserialization vulnerability in the process, case, and task variable REST endpoints that deserialize uploaded serializable variables with ObjectInputStream without a class allow-list. Authenticated attackers holding the access-rest-api privilege can upload a crafted serialized Java object as a variable of type serializable to execute arbitrary operating system commands as the application user. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-77208"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "a8739cd6c5e081dcd7fe",
-      "title": "CVE-2026-71496 - Poweradmin: Broken access control allows zone owners to modify DNS records in other zones",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-71496",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:34+00:00",
-      "summary": "CVE ID : CVE-2026-71496 Published : Dec. 22, 2026, 8:19 p.m. | 30 minutes ago Description : Poweradmin is a web-based DNS administration tool for PowerDNS server. In affected versions across release lines (from 3.0.0 to before 3.9.11; from 4.0.0 to before 4.2.5; from 4.3.0 to before 4.3.4), Poweradmin's web record editor checks permission against a submitted zone identifier but does not verify that the separately identified DNS record belongs to that zone. An authenticated editor with write access to one zone can modify records in zones they are not authorized to edit. The authorization check and the update identify different objects from the submitted form. Versions 3.9.11, 4.2.5, and 4.3.4 fix the issue. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-71496"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "c86a43fe3521500077cb",
-      "title": "CVE-2026-158189 - Multicluster-globalhub/multicluster-globalhub-rhel9-operator: multicluster-global-hub: potential privilege escalation due to olmv0 rbac role aggregation",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158189",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:33+00:00",
-      "summary": "CVE ID : CVE-2026-158189 Published : Dec. 22, 2026, 8:19 p.m. | 30 minutes ago Description : Source review identified potential privilege escalation during Multicluster Global Hub initialization. A tenant-created MulticlusterGlobalHub or MulticlusterGlobalHubAgent can be selected as the singleton instance and cause ServiceAccounts in the tenant's namespace to receive broad cluster permissions. Additional resources can also disrupt reconciliation of an existing instance. The escalation path can expose Secrets or RBAC authority if the generated identities are usable by the tenant. Severity: 9.9 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-158189"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "b45b7b7ff897852f80ac",
-      "title": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-158040",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:32+00:00",
-      "summary": "CVE ID : CVE-2026-158040 Published : Dec. 22, 2026, 8:19 p.m. | 30 minutes ago Description : Inclusion of functionality from an untrusted control sphere in the model loading component in Amazon Deep Java Library before 0.39.0 might allow a context-dependent actor to execute arbitrary code in the process that loads the model via a model package that bundles precompiled Java classes or JAR files. To remediate this issue, users should upgrade to version 0.39.0 or later. In 0.39.0 and later, classes bundled in a model package are loaded only when DJL_LOAD_BUNDLED_CLASSES or -Dai.djl.load_bundled_classes is set, which should be enabled only for models from trusted sources. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-158040"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "f48000b56e7dabde9a9b",
-      "title": "CVE-2026-157089 - Four-Faith F-NR100 hard-coded credentials",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-157089",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:25+00:00",
-      "summary": "CVE ID : CVE-2026-157089 Published : Dec. 22, 2026, 8:19 p.m. | 31 minutes ago Description : A vulnerability was identified in Four-Faith F-NR100 2.0. This issue affects some unknown processing. Such manipulation leads to hard-coded credentials. The attack can be executed remotely. The exploit is publicly available and might be used. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 10.0 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-157089"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "7b293386667643f1ff50",
-      "title": "CVE-2026-157088 - Four-Faith F2A16 Serial AT Command Configuration missing authentication",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-157088",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:25+00:00",
-      "summary": "CVE ID : CVE-2026-157088 Published : Dec. 22, 2026, 8:19 p.m. | 31 minutes ago Description : A vulnerability was determined in Four-Faith F2A16 V4. This vulnerability affects unknown code of the component Serial AT Command Configuration Interface. This manipulation causes missing authentication. The attack needs to be launched locally. The exploit has been publicly disclosed and may be utilized. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-157088"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "c46c8d44b9d9fd7b8c81",
-      "title": "CVE-2026-149110 - Perforce Helix Authentication Service SAML Authentication Bypass",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-149110",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T20:19:18+00:00",
-      "summary": "CVE ID : CVE-2026-149110 Published : Dec. 22, 2026, 8:19 p.m. | 31 minutes ago Description : Perforce Helix Authentication Service (HAS) 2021.2 through 2026.1 uses a sample private key that ships with the product and is publicly available as its default SAML identity provider signing key. This applies when SAML_CERT_FILE is not set and CERT_FILE still points to the bundled sample certificate. This allows an unauthenticated remote attacker to forge signed SAML assertions for any application which uses HAS as a SAML identity provider. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-149110"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
       ]
     },
     {
@@ -519,878 +1660,6 @@
       ],
       "related_sources": [
         "Breaking Defense"
-      ]
-    },
-    {
-      "id": "74e7ea7c1e33c40f2865",
-      "title": "CVE-2026-71361 - Adobe Experience Manager Forms JEE | Cross-site Scripting (DOM-based XSS) (CWE-79)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-71361",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:56+00:00",
-      "summary": "CVE ID : CVE-2026-71361 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM environment to execute malicious JavaScript within the context of the victim's browser. Exploitation of this issue requires user interaction in that a victim must visit a crafted webpage. Scope is changed. Severity: 5.4 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-71361"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "447513aefeb93637f8b9",
-      "title": "CVE-2026-71358 - Adobe Experience Manager Forms JEE | Server-Side Request Forgery (SSRF) (CWE-918)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-71358",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:56+00:00",
-      "summary": "CVE ID : CVE-2026-71358 Published : Dec. 22, 2026, 7:18 p.m. | 1 hour, 31 minutes ago Description : Adobe Experience Manager Forms is affected by a Server-Side Request Forgery (SSRF) vulnerability that could result in privilege escalation. Exploitation of this issue does not require user interaction. Scope is changed. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-71358"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "3ba5397ea23db0918e84",
-      "title": "CVE-2026-157080 - yangzongzhuan RuoYi User Management SysUserController.java editSave unverified password change",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-157080",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:49+00:00",
-      "summary": "CVE ID : CVE-2026-157080 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A weakness has been identified in yangzongzhuan RuoYi 4.8.3/4.8.4. This affects the function editSave of the file SysUserController.java of the component User Management Module. This manipulation of the argument Password causes unverified password change. It is possible to initiate the attack remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 6.5 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-157080"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "9d6cad5a7181b0cd4a57",
-      "title": "CVE-2026-157079 - Weaver Network e-cology Public Browser API RequestBrowserService.java getFromSql sql injection",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-157079",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:48+00:00",
-      "summary": "CVE ID : CVE-2026-157079 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A security flaw has been discovered in Weaver Network e-cology 9.0.0/9.00.2112.03.220528. The impacted element is the function getFromSql of the file RequestBrowserService.java of the component Public Browser API. The manipulation of the argument spellSqlWhere results in sql injection. The attack may be performed from remote. The exploit has been released to the public and may be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-157079"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "b21cd179e64e5921920c",
-      "title": "CVE-2026-157078 - Sanluan PublicCMS Sys.userTokenList Directive AbstractTemplateDirective.java getUserId authorization",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-157078",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:48+00:00",
-      "summary": "CVE ID : CVE-2026-157078 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A vulnerability was identified in Sanluan PublicCMS up to 6.202608.a. The affected element is the function getUserId of the file publiccms-parent/publiccms-core/src/main/java/com/publiccms/common/base/AbstractTemplateDirective.java of the component Sys.userTokenList Directive. The manipulation of the argument authUserId/userId leads to incorrect authorization. The attack is possible to be carried out remotely. The exploit is publicly available and might be used. Upgrading to version 6.202608.b is sufficient to fix this issue. The identifier of the patch is e0780efc7ba2306974e4047bddc87f559d073300. It is recommended to upgrade the affected component. Severity: 6.5 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-157078"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "326a83b52cf2b083f429",
-      "title": "CVE-2026-156373 - NousResearch Hermes Agent Terminal Approval Gate patterns.py authorization",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156373",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:41+00:00",
-      "summary": "CVE ID : CVE-2026-156373 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A vulnerability was determined in NousResearch Hermes Agent up to 1.0.8. This vulnerability affects unknown code of the file approval/detection/patterns.py of the component Terminal Approval Gate. This manipulation causes incorrect authorization. The attack may be initiated remotely. The exploit has been publicly disclosed and may be utilized. The pull request to fix this issue awaits acceptance. Severity: 5.3 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156373"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.003960000",
-      "epss_percentile": "0.356440000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "12e8decf801b8ab2e9f4",
-      "title": "CVE-2026-156349 - TOTOLINK A950RG Firewall firewall.so setIpPortFilterRules stack-based overflow",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156349",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:40+00:00",
-      "summary": "CVE ID : CVE-2026-156349 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A vulnerability was determined in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setIpPortFilterRules in the library /lib/cste_modules/firewall.so of the component Firewall. This manipulation of the argument Comment causes stack-based buffer overflow. The attack can be initiated remotely. The exploit has been publicly disclosed and may be utilized. Severity: 6.9 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156349"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.005560000",
-      "epss_percentile": "0.478680000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "86f671b756f8259e07f2",
-      "title": "CVE-2026-156346 - RT-Thread iso9660 Filesystem Driver dfs_iso9660.c iso9660_lookup off-by-one",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156346",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:40+00:00",
-      "summary": "CVE ID : CVE-2026-156346 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A flaw has been found in RT-Thread 5.2.0/5.2.1/5.2.2/5.3.0. Impacted is the function iso9660_lookup of the file components/dfs/dfs_v1/filesystems/iso9660/dfs_iso9660.c of the component iso9660 Filesystem Driver. Executing a manipulation of the argument namelen can lead to off-by-one. The attack requires local access. The exploit has been published and may be used. This patch is called 26d148c3c71f9101fb285247ce8ccb0ae3efddc1. It is advisable to implement a patch to correct this issue. Severity: 4.8 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156346"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.001800000",
-      "epss_percentile": "0.075030000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "f9c5993dc03d04e02ec6",
-      "title": "CVE-2026-156343 - RT-Thread ivshmem.c ivshmem_pci_probe out-of-bounds write",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156343",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:40+00:00",
-      "summary": "CVE ID : CVE-2026-156343 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A weakness has been identified in RT-Thread up to 5.3.0. This affects the function ivshmem_pci_probe of the file components/drivers/ivshmem/ivshmem.c. This manipulation causes out-of-bounds write. The attack needs to be launched locally. The exploit has been made available to the public and could be used for attacks. Patch name: 43791bbf2e618414fa6d59c56831b6909d05f611. It is suggested to install a patch to address this issue. Severity: 6.3 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156343"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.001800000",
-      "epss_percentile": "0.075030000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "53575fb2166f2aee282a",
-      "title": "CVE-2026-156340 - TOTOLINK A950RG wireless.so setWiFiWdsAddConfig stack-based overflow",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156340",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:39+00:00",
-      "summary": "CVE ID : CVE-2026-156340 Published : Dec. 22, 2026, 7:18 p.m. | 1 hour, 31 minutes ago Description : A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow. The attack can be launched remotely. The exploit has been publicly disclosed and may be utilized. Severity: 9.4 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156340"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.010520000",
-      "epss_percentile": "0.660970000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "68b2f2b9d33e7271cffb",
-      "title": "CVE-2026-156337 - TOTOLINK A950RG wireless.so setWiFiRepeaterConfig stack-based overflow",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156337",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:39+00:00",
-      "summary": "CVE ID : CVE-2026-156337 Published : Dec. 22, 2026, 7:18 p.m. | 1 hour, 31 minutes ago Description : A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterConfig in the library /lib/cste_modules/wireless.so. This manipulation of the argument apcliKey causes stack-based buffer overflow. It is possible to initiate the attack remotely. The exploit has been published and may be used. Severity: 9.4 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156337"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.015090000",
-      "epss_percentile": "0.758660000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "c80caf764d2d4225629e",
-      "title": "CVE-2026-156277 - modified eCommerce Shopsoftware Storefront Banner Display xtc_display_banner.inc.php xtc_display_banner cross site scripting",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156277",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:39+00:00",
-      "summary": "CVE ID : CVE-2026-156277 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A flaw has been found in modified eCommerce Shopsoftware 3.3.0/3.3.1. This affects the function xtc_display_banner of the file inc/xtc_display_banner.inc.php of the component Storefront Banner Display. Executing a manipulation of the argument banners_html_text can lead to cross site scripting. The attack can be launched remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 4.8 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156277"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.003500000",
-      "epss_percentile": "0.302460000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "9cd191d852fae6e20659",
-      "title": "CVE-2026-156272 - SparkShop API JWT Authentication common.php getJWT hard-coded key",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156272",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:39+00:00",
-      "summary": "CVE ID : CVE-2026-156272 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A flaw has been found in SparkShop up to 1.1.13. Impacted is the function getJWT of the file sparkshop/app/common.php of the component API JWT Authentication. This manipulation causes use of hard-coded cryptographic key . It is possible to initiate the attack remotely. The exploit has been published and may be used. Patch name: f2fd96b12c30c36ab4148e585f7a565c505edb60. It is suggested to install a patch to address this issue. Severity: 7.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156272"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.007090000",
-      "epss_percentile": "0.552470000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "3affe1b2581152b128a4",
-      "title": "CVE-2026-156258 - rishirajsinghjhelumi Restaurant-Management-Ordering-System Menu view_menu.php print_menu cross site scripting",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156258",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:38+00:00",
-      "summary": "CVE ID : CVE-2026-156258 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : A vulnerability was found in rishirajsinghjhelumi Restaurant-Management-Ordering-System up to 807a43068225b963758c5dcf2b2515f57d03be62. This affects the function print_menu of the file view_menu.php of the component Menu Handler. The manipulation of the argument food_name results in cross site scripting. The attack may be launched remotely. The exploit has been made public and could be used. The project was informed of the problem early through an issue report but has not responded yet. Severity: 5.3 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156258"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.004430000",
-      "epss_percentile": "0.400400000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "a3a88fb9a913ba9596f3",
-      "title": "CVE-2026-156255 - Linksys Velop LN1100 Web Interface CGI container.cgi install path traversal",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156255",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:38+00:00",
-      "summary": "CVE ID : CVE-2026-156255 Published : Dec. 22, 2026, 7:18 p.m. | 1 hour, 31 minutes ago Description : A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c_name leads to path traversal. It is possible to launch the attack remotely. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 9.9 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156255"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.011650000",
-      "epss_percentile": "0.690270000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "19f94d6ca3e07f434458",
-      "title": "CVE-2026-155825 - GlitchTip through 7.0.3 Missing Authorization in Legacy Issue Comment Routes",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-155825",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:33+00:00",
-      "summary": "CVE ID : CVE-2026-155825 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : GlitchTip through 7.0.3 contains a missing authorization vulnerability in the legacy issue comment routes that allows any member of an organization to edit or delete comments written by other members. Authenticated attackers holding the lowest organization role can send PUT or DELETE requests to /api/0/issues/{issue_id}/comments/{comment_id}/ to change or remove another member's comment, and an edited comment continues to display its original author. The organization-scoped comment routes enforce an author, manager or owner check, but the legacy routes do not. Severity: 5.3 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-155825"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "98bc9b9c3e55a2babbb0",
-      "title": "CVE-2026-155823 - MMDVM-Host Stack Out-of-Bounds Write via Empty Transparent Data UDP Datagram",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-155823",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:33+00:00",
-      "summary": "CVE ID : CVE-2026-155823 Published : Dec. 22, 2026, 7:18 p.m. | 1 hour, 31 minutes ago Description : MMDVM-Host prior to commit 3da53d8, including 1.0, contains a signed to unsigned conversion vulnerability in the Transparent Data UDP handler in CMMDVMHost::run(), which stores the -1 returned by CUDPSocket::read() for an empty datagram in an unsigned length that passes the greater-than-zero check, causing CModem::writeTransparentData() to copy 0xFFFFFFFF bytes into a 250-byte stack buffer. Unauthenticated remote attackers who can reach the Transparent Data port (40095 by default), which listens on all interfaces and accepts datagrams from any source, can send a single empty UDP datagram to crash MMDVM-Host and take the repeater or hotspot off the air, causing a denial of service. Only deployments with [Transparent Data] Enable=1 are affected. Severity: 8.2 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-155823"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "88d0b4903c6eb3936e85",
-      "title": "CVE-2026-141497 - Adobe Experience Manager Forms JEE | Cross-site Scripting (Stored XSS) (CWE-79)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-141497",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:22+00:00",
-      "summary": "CVE ID : CVE-2026-141497 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed. Severity: 5.4 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-141497"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "454f1827cd2cc6af77f6",
-      "title": "CVE-2026-132878 - Adobe Experience Manager Forms JEE | Cross-site Scripting (Stored XSS) (CWE-79)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-132878",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:19+00:00",
-      "summary": "CVE ID : CVE-2026-132878 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed. Severity: 5.4 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-132878"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "3737fe4ae6e287c1d21d",
-      "title": "CVE-2026-132867 - Adobe Experience Manager Forms JEE | Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') (CWE-22)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-132867",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:18+00:00",
-      "summary": "CVE ID : CVE-2026-132867 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by an Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability that could lead to arbitrary file system read. An attacker could exploit this vulnerability to access sensitive files and directories outside the intended access scope. Exploitation of this issue does not require user interaction. Scope is changed. Severity: 7.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-132867"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "8aaec52a7155cc9ec167",
-      "title": "CVE-2026-132866 - Adobe Experience Manager Forms JEE | Cross-site Scripting (Stored XSS) (CWE-79)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-132866",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:18+00:00",
-      "summary": "CVE ID : CVE-2026-132866 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed. Severity: 5.4 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-132866"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "c7f33db522998d326593",
-      "title": "CVE-2026-132863 - Adobe Experience Manager Forms JEE | Cross-site Scripting (Stored XSS) (CWE-79)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-132863",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:18+00:00",
-      "summary": "CVE ID : CVE-2026-132863 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by a stored Cross-Site Scripting (XSS) vulnerability that could be abused by a low-privileged attacker to inject malicious scripts into vulnerable form fields. Malicious JavaScript may be executed in a victim's browser when they browse to the page containing the vulnerable field. Scope is changed. Severity: 5.4 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-132863"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "338cd7f81c0ad4d26c74",
-      "title": "CVE-2026-132861 - Adobe Experience Manager Forms JEE | Cross-site Scripting (DOM-based XSS) (CWE-79)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-132861",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:18+00:00",
-      "summary": "CVE ID : CVE-2026-132861 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM environment to execute malicious JavaScript within the context of the victim's browser. Exploitation of this issue requires user interaction in that a victim must visit a crafted webpage. Scope is changed. Severity: 5.4 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-132861"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "29a4462f55470bdb7b7c",
-      "title": "CVE-2026-132597 - Adobe Experience Manager Forms JEE | Cross-site Scripting (DOM-based XSS) (CWE-79)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-132597",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:18+00:00",
-      "summary": "CVE ID : CVE-2026-132597 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM environment to execute malicious JavaScript within the context of the victim's browser. Exploitation of this issue requires user interaction in that a victim must visit a crafted webpage. Scope is changed. Severity: 5.4 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-132597"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "cbfa285be24895b76cc2",
-      "title": "CVE-2026-132595 - Adobe Experience Manager Forms JEE | Cross-site Scripting (DOM-based XSS) (CWE-79)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-132595",
-      "source": "CVEFeed.io — Últimas CVE",
-      "category": "Vulnerabilidades",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:17+00:00",
-      "summary": "CVE ID : CVE-2026-132595 Published : Dec. 22, 2026, 7:18 p.m. | 23 minutes ago Description : Adobe Experience Manager Forms is affected by a DOM-based Cross-Site Scripting (XSS) vulnerability. An attacker could exploit this issue by manipulating the DOM environment to execute malicious JavaScript within the context of the victim's browser. Exploitation of this issue requires user interaction in that a victim must visit a crafted webpage. Scope is changed. Severity: 5.4 | MEDIUM Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-132595"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — Últimas CVE"
-      ]
-    },
-    {
-      "id": "fb7adfbd7f49ad606533",
-      "title": "CVE-2026-119016 - Adobe Experience Manager Forms JEE | Deserialization of Untrusted Data (CWE-502)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-119016",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:08+00:00",
-      "summary": "CVE ID : CVE-2026-119016 Published : Dec. 22, 2026, 7:18 p.m. | 1 hour, 32 minutes ago Description : Adobe Experience Manager Forms is affected by a Deserialization of Untrusted Data vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. Severity: 9.9 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-119016"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "7361b9ef4b49287903c7",
-      "title": "CVE-2026-119015 - Adobe Experience Manager Forms JEE | Improper Control of Generation of Code ('Code Injection') (CWE-94)",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-119015",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T19:18:07+00:00",
-      "summary": "CVE ID : CVE-2026-119015 Published : Dec. 22, 2026, 7:18 p.m. | 1 hour, 32 minutes ago Description : Adobe Experience Manager Forms is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit this vulnerability to execute arbitrary code. Exploitation of this issue does not require user interaction. Scope is changed. Severity: 9.9 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-119015"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
       ]
     },
     {
@@ -1504,201 +1773,6 @@
       ],
       "related_sources": [
         "The War Zone (TWZ)"
-      ]
-    },
-    {
-      "id": "009ec92b9106da9d4d67",
-      "title": "CVE-2026-157075 - Mercury MAX1500G dms Service null pointer dereference",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-157075",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T18:19:42+00:00",
-      "summary": "CVE ID : CVE-2026-157075 Published : Dec. 22, 2026, 6:19 p.m. | 2 hours, 30 minutes ago Description : A vulnerability has been found in Mercury MAX1500G 1.0_1.0.3_Build_20240624_Rel.41062. This vulnerability affects unknown code of the component dms Service. Such manipulation of the argument Password as part of JSON leads to null pointer dereference. The attack may be launched remotely. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-157075"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "fc565d3ed4b9cc647659",
-      "title": "CVE-2026-156448 - Command Injection Vulnerability Caused by Insufficient Input Validation on Yealink MeetingBar A40",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156448",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T18:19:41+00:00",
-      "summary": "CVE ID : CVE-2026-156448 Published : Dec. 22, 2026, 6:19 p.m. | 2 hours, 30 minutes ago Description : The devctlserver service of Yealink MeetingBar A40 performs insufficient validation and escaping on request content. If the built-in wireless access point is enabled and an actor has access to the wireless network and related services, unexpected command execution may occur. Combined with other security issues, privilege escalation and retrieval of device configuration information may be possible. The impact is primarily limited to the coverage area of the wireless access point. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156448"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.004670000",
-      "epss_percentile": "0.419870000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "b34f6f5664ff689dd0c0",
-      "title": "CVE-2026-156447 - Arbitrary File Read and Write Vulnerability in File Transfer of Yealink Devices",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-156447",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T18:19:41+00:00",
-      "summary": "CVE ID : CVE-2026-156447 Published : Dec. 22, 2026, 6:19 p.m. | 2 hours, 30 minutes ago Description : The file transfer service of Yealink Devices does not enforce path scope restrictions. An actor with valid credentials may read sensitive device information or overwrite files accessible within the privilege scope of the service process. Severity: 9.6 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-156447"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.003420000",
-      "epss_percentile": "0.293320000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "e8656ad2a4194bf9e7be",
-      "title": "CVE-2026-155942 - Github.com/kuadrant/kuadrant-operator: kuadrant-operator: kuadrant-operator: potential privilege escalation due to olmv0 rbac role aggregation",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-155942",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T18:19:40+00:00",
-      "summary": "CVE ID : CVE-2026-155942 Published : Dec. 22, 2026, 6:19 p.m. | 2 hours, 30 minutes ago Description : A flaw was found in kuadrant-operator. Improper role aggregation rules within the Operator Lifecycle Manager (OLM) grant namespace-scoped users unintended Role-Based Access Control (RBAC) privileges through custom resources. An authenticated user with limited namespace access can exploit this issue to achieve privilege escalation. This allows the attacker to access resources beyond their assigned scope, including reading sensitive secrets across namespaces. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-155942"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "48d16de67b2547e5c163",
-      "title": "CVE-2026-155750 - XWiki Platform Live Data Macro vulnerable to stored cross-site scripting via the data-config-content-trusted attribute",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-155750",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T18:19:39+00:00",
-      "summary": "CVE ID : CVE-2026-155750 Published : Dec. 22, 2026, 6:19 p.m. | 2 hours, 30 minutes ago Description : XWiki Platform is a generic wiki platform. The Live Data macro is bundled with XWiki Standard by default. By writing the HTML that the Live Data macro would produce, it is possible to set the data-config-content-trusted attribute to true without script rights. That way, the attacker is able to inject untrusted content in the Live Data HTML, leading to a stored cross-site scripting (XSS) vulnerability. The vulnerability has been patched in XWiki 16.10.18, 17.10.10, 18.4.1 and 18.5.0-rc-1. The producer now passes the content-trusted flag inside a JSON script element that the HTML sanitizer strips from untrusted markup. As a workaround, it is possible to add data-config-content-trusted to the xml.htmlElementSanitizer.forbidAttributes property. See https://extensions.xwiki.org/xwiki/bin/view/Extension/XML%20Module#HHTMLCleaning for the corresponding documentation. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-155750"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "epss": "0.007130000",
-      "epss_percentile": "0.553950000",
-      "epss_date": "2026-12-22",
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
-      ]
-    },
-    {
-      "id": "0434d1aa5d27d424a5e2",
-      "title": "CVE-2026-155101 - A case-fold twin's reset token sets the Global Owner's password",
-      "url": "https://cvefeed.io/vuln/detail/CVE-2026-155101",
-      "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
-      "category": "Vulnerabilidades de alta severidad",
-      "region": "Global",
-      "published_at": "2026-12-22T18:19:39+00:00",
-      "summary": "CVE ID : CVE-2026-155101 Published : Dec. 22, 2026, 6:19 p.m. | 2 hours, 30 minutes ago Description : A Unicode case-handling mismatch in the password reset feature of MongoDB Ops Manager lets an unauthenticated party, on installations where self-registration is enabled (the default), set the password of another local user account, including the Global Owner. This may result in full administrative access to the Ops Manager installation, unauthorized reading and changing of data in every organization and project, and loss of access for the affected user. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-      "type": "article",
-      "tags": [
-        "vulnerabilidad"
-      ],
-      "cves": [
-        "CVE-2026-155101"
-      ],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-22T21:30:00+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)"
       ]
     },
     {
@@ -30808,7 +30882,7 @@
         "incluida en CISA KEV",
         "ransomware/campaña"
       ],
-      "collected_at": "2026-12-22T21:30:02+00:00",
+      "collected_at": "2026-12-23T01:47:08+00:00",
       "vendor": "ServiceNow",
       "product": "ServiceNow AI Platform",
       "kev": true,
@@ -30817,8 +30891,7 @@
       "known_ransomware_campaign_use": "Unknown",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "related_sources": [
-        "CISA Known Exploited Vulnerabilities (KEV)",
-        "NVD CVE API"
+        "CISA Known Exploited Vulnerabilities (KEV)"
       ]
     },
     {
@@ -30845,7 +30918,7 @@
         "incluida en CISA KEV",
         "ransomware/campaña"
       ],
-      "collected_at": "2026-12-22T21:30:02+00:00",
+      "collected_at": "2026-12-23T01:47:08+00:00",
       "vendor": "Apple",
       "product": "iOS and iPadOS",
       "kev": true,
@@ -30854,8 +30927,7 @@
       "known_ransomware_campaign_use": "Unknown",
       "required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
       "related_sources": [
-        "CISA Known Exploited Vulnerabilities (KEV)",
-        "NVD CVE API"
+        "CISA Known Exploited Vulnerabilities (KEV)"
       ]
     },
     {
@@ -47917,34 +47989,6 @@
       ],
       "related_sources": [
         "OpenAI News"
-      ]
-    },
-    {
-      "id": "ca0ea7108b07230b2baf",
-      "title": "Nestlé data breach exposed information of 1 million accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts",
-      "source": "BleepingComputer",
-      "category": "Noticias de ciberseguridad",
-      "region": "Global",
-      "published_at": "2026-12-21T12:56:24+00:00",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
-      "type": "article",
-      "tags": [
-        "filtracion"
-      ],
-      "cves": [],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-12-21T18:59:32+00:00",
-      "sectors": [
-        "publico",
-        "privado"
-      ],
-      "related_sources": [
-        "BleepingComputer"
       ]
     },
     {
@@ -181774,35 +181818,6 @@
       ]
     },
     {
-      "id": "a91b47f6b68f80bac9bc",
-      "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
-      "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon",
-      "source": "Unit 42",
-      "category": "Investigación de amenazas",
-      "region": "Global",
-      "published_at": "2026-11-25T15:00:09+00:00",
-      "summary": "Unit 42 examines the evolution of AI-driven cyberattacks and outlines proactive defense strategies for security teams. The post The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense appeared first on Unit 42 .",
-      "type": "article",
-      "tags": [
-        "defensa_militar"
-      ],
-      "cves": [],
-      "priority_score": 10,
-      "priority_label": "informativa",
-      "priority_basis": [
-        "clasificación inicial por defecto"
-      ],
-      "collected_at": "2026-11-25T22:34:28+00:00",
-      "sectors": [
-        "publico",
-        "privado",
-        "defensa"
-      ],
-      "related_sources": [
-        "Unit 42"
-      ]
-    },
-    {
       "id": "ab32c32a4668debef58a",
       "title": "The Great Escape: Tradecraft insights from an agentic swarm",
       "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm",
@@ -262101,10 +262116,10 @@
       "ok": true,
       "count": 15,
       "error": null,
-      "checked_at": "2026-12-22T01:27:22+00:00",
+      "checked_at": "2026-12-23T01:46:43+00:00",
       "http_status": 200,
-      "last_published_at": "2026-12-21T22:15:05+00:00",
-      "duration_ms": 122
+      "last_published_at": "2026-12-22T23:00:48+00:00",
+      "duration_ms": 89
     },
     {
       "source": "BleepingComputer",
@@ -262112,10 +262127,10 @@
       "ok": true,
       "count": 15,
       "error": null,
-      "checked_at": "2026-12-22T21:29:41+00:00",
+      "checked_at": "2026-12-23T01:46:43+00:00",
       "http_status": 200,
-      "last_published_at": "2026-12-22T21:25:12+00:00",
-      "duration_ms": 51
+      "last_published_at": "2026-12-22T22:32:06+00:00",
+      "duration_ms": 174
     },
     {
       "source": "The Hacker News",
@@ -262220,12 +262235,12 @@
       "source": "The War Zone (TWZ)",
       "url": "https://www.twz.com/feed",
       "ok": true,
-      "count": 30,
+      "count": 32,
       "error": null,
-      "checked_at": "2026-12-22T21:29:48+00:00",
+      "checked_at": "2026-12-23T01:46:53+00:00",
       "http_status": 200,
-      "last_published_at": "2026-12-22T18:21:37+00:00",
-      "duration_ms": 252
+      "last_published_at": "2026-12-22T22:34:51+00:00",
+      "duration_ms": 554
     },
     {
       "source": "CyberScoop",
@@ -262376,10 +262391,10 @@
       "ok": true,
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-22T21:30:00+00:00",
+      "checked_at": "2026-12-23T01:47:07+00:00",
       "http_status": 200,
-      "last_published_at": "2026-12-22T19:18:56+00:00",
-      "duration_ms": 81
+      "last_published_at": "2026-12-23T00:45:16+00:00",
+      "duration_ms": 120
     },
     {
       "source": "CVEFeed.io — CVE altas y críticas (CVSS ≥ 8)",
@@ -262387,10 +262402,10 @@
       "ok": true,
       "count": 25,
       "error": null,
-      "checked_at": "2026-12-22T21:30:00+00:00",
+      "checked_at": "2026-12-23T01:47:07+00:00",
       "http_status": 200,
-      "last_published_at": "2026-12-22T20:33:01+00:00",
-      "duration_ms": 48
+      "last_published_at": "2026-12-23T00:19:04+00:00",
+      "duration_ms": 56
     },
     {
       "source": "AssureStart — CVE de proveedores (CVSS ≥ 7)",
@@ -262431,33 +262446,33 @@
       "ok": true,
       "count": 1,
       "error": null,
-      "checked_at": "2026-12-22T21:30:18+00:00",
+      "checked_at": "2026-12-23T01:47:25+00:00",
       "http_status": 200,
-      "batch_fetch_time": "2026-12-22T21:23:37.198Z",
-      "records_seen": 3,
-      "records_checked": 3,
-      "skipped_outside_lookback": 2,
+      "batch_fetch_time": "2026-12-23T01:25:38.524Z",
+      "records_seen": 1,
+      "records_checked": 1,
+      "skipped_outside_lookback": 0,
       "partial": false,
-      "duration_ms": 275
+      "duration_ms": 105
     },
     {
       "source": "FIRST EPSS",
       "url": "https://api.first.org/data/v1/epss",
       "ok": true,
-      "count": 3913,
+      "count": 3900,
       "error": null,
-      "checked_at": "2026-12-22T21:30:19+00:00",
+      "checked_at": "2026-12-23T01:47:25+00:00",
       "cves_requested": 46,
-      "epss_checked_at": "2026-12-22T21:30:19+00:00",
-      "duration_ms": 285
+      "epss_checked_at": "2026-12-23T01:47:26+00:00",
+      "duration_ms": 311
     }
   ],
   "notice": "Información recopilada de fuentes públicas. Verifica siempre el informe original. La presencia de una publicación no implica que todos sus datos estén confirmados.",
   "stats": {
-    "items_before_deduplication": 7927,
-    "items_after_deduplication": 7899,
-    "items_published": 7899,
-    "items_stale_preserved": 5370,
+    "items_before_deduplication": 7915,
+    "items_after_deduplication": 7901,
+    "items_published": 7901,
+    "items_stale_preserved": 5356,
     "sources_ok": 32,
     "sources_total": 34
   }
